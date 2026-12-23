@@ -1,12 +1,12 @@
 # GitHub Watch Feed — 最新動向
 
-- 生成日時: 2026-12-24 04:53 JST
+- 生成日時: 2026-12-24 05:14 JST
 - 対象期間: 直近48時間
 - 更新: GitHub Actions が6時間ごとに自動実行
 
 ## 1. PS5 ELF・自作ユーティリティ
 
-- [2026-12-24 04:42 JST] **RandomLuckyG/ps5-mod-env**（Repo ★7） AI-native PS5 homebrew modding, debugging & reverse-engineering studio (ps5-payload-sdk ELF daemon + Python CLI/MCP bridge + WebUI)
+- [2026-12-24 05:12 JST] **RandomLuckyG/ps5-mod-env**（Repo ★7） AI-native PS5 homebrew modding, debugging & reverse-engineering studio (ps5-payload-sdk ELF daemon + Python CLI/MCP bridge + WebUI)
   - language: C++
   - https://github.com/RandomLuckyG/ps5-mod-env
 - [2026-12-24 04:32 JST] **rzmz9rnf64-web/savagewind-broker-1400**（Repo ★0） SavageWind storagebroker rebuilt with ps-payload-dev/sdk-nxg (PS5 14.00)
@@ -18,6 +18,9 @@
 - [2026-12-24 04:10 JST] **a872617/ViceHUD-Native**（Repo ★0） PS5 GTA VI 字幕与 HUD 增强插件（业务本体 vyouweiyou，优化修改 鱼加面）
   - language: C++
   - https://github.com/a872617/ViceHUD-Native
+- [2026-12-24 03:55 JST] **bsk193/ps5-payloads-mirror-x**（Repo ★2） PS5 homebrew payloads mirror — fork of itsPLK/ps5-payloads-mirror with extended catalog, version history, and FW ranges for pldmgrx.
+  - language: Python
+  - https://github.com/bsk193/ps5-payloads-mirror-x
 - [2026-12-24 03:54 JST] **strongt1me/ps5-cooling-system-center-pro**（Repo ★26） Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (D…
   - language: C
   - https://github.com/strongt1me/ps5-cooling-system-center-pro
@@ -33,9 +36,6 @@
 - [2026-12-24 03:13 JST] **farquer/ps5-payloads-mirror**（Repo ★18） 
   - language: Python
   - https://github.com/farquer/ps5-payloads-mirror
-- [2026-12-24 03:09 JST] **AidenGms/ps5-payload-catalog**（Repo ★0） Json Payload Managers for auto update github dependencies
-  - language: Python
-  - https://github.com/AidenGms/ps5-payload-catalog
 - [2026-12-24 02:03 JST] **windystrife/ps5-vicefx**（Release v1.1.1） ViceFX 1.1.1
   - **LSFG holds together in fast camera turns, and Mode 40→120 no longer promises frames it does not make.** For GTA VI 01.003.001 (PPSA38500, PPSA01547) and 01.00…
   - https://github.com/windystrife/ps5-vicefx/releases/tag/v1.1.1
@@ -158,12 +158,12 @@
 
 ## 3. Muse関連（Meta AI）
 
-- [2026-12-24 04:51 JST] **ffroliva/musectl**（Repo ★3） Command line and MCP server for Meta Muse speech, image and video generation through a headless browser. Independent of Meta.
-  - language: Python
-  - https://github.com/ffroliva/musectl
-- [2026-12-24 04:50 JST] **solomons1688/magpie-plugin-muse-proto**（Repo ★0） One-install Magpie plugin for Muse.ai pure-protocol chat, image and video generation
+- [2026-12-24 05:03 JST] **solomons1688/magpie-plugin-muse-proto**（Repo ★0） One-install Magpie plugin for Muse.ai pure-protocol chat, image and video generation
   - language: JavaScript
   - https://github.com/solomons1688/magpie-plugin-muse-proto
+- [2026-12-24 04:55 JST] **ffroliva/musectl**（Repo ★3） Command line and MCP server for Meta Muse speech, image and video generation through a headless browser. Independent of Meta.
+  - language: Python
+  - https://github.com/ffroliva/musectl
 - [2026-12-24 04:09 JST] **lucaisgrowing/muse-switcher**（Repo ★180） Ultra-light native desktop client (macOS & Windows) for Meta Muse (muse.ai): isolated multi-account switching, live quota handoff, E2EE mobi…
   - language: TypeScript
   - https://github.com/lucaisgrowing/muse-switcher
@@ -191,40 +191,45 @@
 
 ## 4. Android / 自作・ツール関連
 
-- [2026-12-24 04:53 JST] **ldakhoa/tether**（Repo ★46） The all-in-one device app for mobile developers and their coding agents: iOS simulators, iPhones, Android and Apple Watch, with an MCP serve…
-  - language: Rust
-  - https://github.com/ldakhoa/tether
-- [2026-12-24 04:52 JST] **aglose/apksim**（Repo ★1254） Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.
-  - language: Java
-  - https://github.com/aglose/apksim
-- [2026-12-24 04:50 JST] **north-star-hq/agentlane**（Repo ★3） Run swarms of AI coding agents on one machine, each with its own ports, dev servers, database and simulator, emulator or browser. Works with…
+- [2026-12-24 05:11 JST] **north-star-hq/agentlane**（Repo ★3） Run swarms of AI coding agents on one machine, each with its own ports, dev servers, database and simulator, emulator or browser. Works with…
   - language: TypeScript
   - https://github.com/north-star-hq/agentlane
-- [2026-12-24 04:48 JST] **mmadwn/gawport**（Repo ★0） Android games and apps on a Mac, each in its own window. Swift + Metal client for Google's Android Emulator.
-  - language: Swift
-  - https://github.com/mmadwn/gawport
+- [2026-12-24 05:09 JST] **RevylAI/revyl-cli**（Repo ★527） Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
+  - language: Go
+  - https://github.com/RevylAI/revyl-cli
+- [2026-12-24 05:05 JST] **rootnative/devhub**（Repo ★0） Keep every Expo development build, and open any one on a simulator. A CLI and a local page for your EAS dev clients.
+  - language: TypeScript
+  - https://github.com/rootnative/devhub
+- [2026-12-24 05:03 JST] **ldakhoa/tether**（Repo ★46） The all-in-one device app for mobile developers and their coding agents: iOS simulators, iPhones, Android and Apple Watch, with an MCP serve…
+  - language: Rust
+  - https://github.com/ldakhoa/tether
+- [2026-12-24 05:01 JST] **aglose/apksim**（Repo ★1255） Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.
+  - language: Java
+  - https://github.com/aglose/apksim
+- [2026-12-24 04:53 JST] **Aditya1404Sal/wasmdroid**（Repo ★2386） 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No …
+  - language: JavaScript
+  - https://github.com/Aditya1404Sal/wasmdroid
 - [2026-12-24 04:48 JST] **dima-xd/armbat**（Repo ★219） Run 32-bit ARM Android apps and games on a 64-bit-only device: no root, no 32-bit ABI. A32 to ARM64 JIT (Dynarmic), real bionic userland, ow…
   - language: C++
   - https://github.com/dima-xd/armbat
 - [2026-12-24 04:39 JST] **callstack/agent-device**（Repo ★5866） Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop a…
   - language: TypeScript
   - https://github.com/callstack/agent-device
-- [2026-12-24 04:32 JST] **RevylAI/revyl-cli**（Repo ★527） Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
-  - language: Go
-  - https://github.com/RevylAI/revyl-cli
-- [2026-12-24 04:25 JST] **jo-duchan/tapflow**（Repo ★2652） Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing t…
+- [2026-12-24 04:25 JST] **jo-duchan/tapflow**（Repo ★2653） Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing t…
   - language: TypeScript
   - https://github.com/jo-duchan/tapflow
-- [2026-12-24 04:12 JST] **bmcreations/loupe**（Repo ★28） The mobile device layer for AI agents. Test Android and iOS apps in parallel on real devices, emulators and simulators. Watch live in your b…
-  - language: Go
-  - https://github.com/bmcreations/loupe
-- [2026-12-24 04:08 JST] **alexxbo/sdk-manager-for-android**（Repo ★1） Mac app that replaces the Android SDK Manager and core of the Device Manager
-  - language: Swift
-  - https://github.com/alexxbo/sdk-manager-for-android
+- [2026-12-24 04:21 JST] **ModAVD/ModAVD**（Repo ★123） Android emulator built from AOSP Android Emulator 37.2.10 with patches / 基于 AOSP Android Emulator 37.2.10 的安卓模拟器
+  - language: Python
+  - https://github.com/ModAVD/ModAVD
 
 ## 前回からの主な変化（差分サマリー）
 
-- 初回生成のため差分なし（次回から新規項目を表示）
+- 新規: **bsk193/ps5-payloads-mirror-x**（Repo ★2）PS5 homebrew payloads mirror — fork of itsPLK/ps5-payloads-mirror with extended catalog, version history, and FW ranges for pldmgrx. — https://github.com/bsk193/ps5-payloads-mirror-x
+- 新規: **rootnative/devhub**（Repo ★0）Keep every Expo development build, and open any one on a simulator. A CLI and a local page for your EAS dev clients. — https://github.com/rootnative/devhub
+- 新規: **aglose/apksim**（Repo ★1255）Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM. — https://github.com/aglose/apksim
+- 新規: **Aditya1404Sal/wasmdroid**（Repo ★2386）📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No … — https://github.com/Aditya1404Sal/wasmdroid
+- 新規: **jo-duchan/tapflow**（Repo ★2653）Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing t… — https://github.com/jo-duchan/tapflow
+- 新規: **ModAVD/ModAVD**（Repo ★123）Android emulator built from AOSP Android Emulator 37.2.10 with patches / 基于 AOSP Android Emulator 37.2.10 的安卓模拟器 — https://github.com/ModAVD/ModAVD
 
 ## ログ（取得エラー）
 

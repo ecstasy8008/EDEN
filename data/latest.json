@@ -1,5 +1,5 @@
 {
-  "generated_at_jst": "2026-12-24 04:53 JST",
+  "generated_at_jst": "2026-12-24 05:14 JST",
   "window_hours": 48,
   "genres": [
     {
@@ -10,7 +10,7 @@
           "repo": "RandomLuckyG/ps5-mod-env",
           "title": "AI-native PS5 homebrew modding, debugging & reverse-engineering studio (ps5-payload-sdk ELF daemon + Python CLI/MCP bridge + WebUI)",
           "version": "★7",
-          "updated_at": "2026-12-23T19:42:38Z",
+          "updated_at": "2026-12-23T20:12:48Z",
           "summary": "language: C++",
           "url": "https://github.com/RandomLuckyG/ps5-mod-env"
         },
@@ -40,6 +40,15 @@
           "updated_at": "2026-12-23T19:10:52Z",
           "summary": "language: C++",
           "url": "https://github.com/a872617/ViceHUD-Native"
+        },
+        {
+          "kind": "repo",
+          "repo": "bsk193/ps5-payloads-mirror-x",
+          "title": "PS5 homebrew payloads mirror — fork of itsPLK/ps5-payloads-mirror with extended catalog, version history, and FW ranges for pldmgrx.",
+          "version": "★2",
+          "updated_at": "2026-12-23T18:55:02Z",
+          "summary": "language: Python",
+          "url": "https://github.com/bsk193/ps5-payloads-mirror-x"
         },
         {
           "kind": "repo",
@@ -85,15 +94,6 @@
           "updated_at": "2026-12-23T18:13:12Z",
           "summary": "language: Python",
           "url": "https://github.com/farquer/ps5-payloads-mirror"
-        },
-        {
-          "kind": "repo",
-          "repo": "AidenGms/ps5-payload-catalog",
-          "title": "Json Payload Managers for auto update github dependencies",
-          "version": "★0",
-          "updated_at": "2026-12-23T18:09:11Z",
-          "summary": "language: Python",
-          "url": "https://github.com/AidenGms/ps5-payload-catalog"
         },
         {
           "kind": "release",
@@ -485,21 +485,21 @@
       "items": [
         {
           "kind": "repo",
-          "repo": "ffroliva/musectl",
-          "title": "Command line and MCP server for Meta Muse speech, image and video generation through a headless browser. Independent of Meta.",
-          "version": "★3",
-          "updated_at": "2026-12-23T19:51:36Z",
-          "summary": "language: Python",
-          "url": "https://github.com/ffroliva/musectl"
-        },
-        {
-          "kind": "repo",
           "repo": "solomons1688/magpie-plugin-muse-proto",
           "title": "One-install Magpie plugin for Muse.ai pure-protocol chat, image and video generation",
           "version": "★0",
-          "updated_at": "2026-12-23T19:50:49Z",
+          "updated_at": "2026-12-23T20:03:30Z",
           "summary": "language: JavaScript",
           "url": "https://github.com/solomons1688/magpie-plugin-muse-proto"
+        },
+        {
+          "kind": "repo",
+          "repo": "ffroliva/musectl",
+          "title": "Command line and MCP server for Meta Muse speech, image and video generation through a headless browser. Independent of Meta.",
+          "version": "★3",
+          "updated_at": "2026-12-23T19:55:00Z",
+          "summary": "language: Python",
+          "url": "https://github.com/ffroliva/musectl"
         },
         {
           "kind": "repo",
@@ -580,10 +580,37 @@
       "items": [
         {
           "kind": "repo",
+          "repo": "north-star-hq/agentlane",
+          "title": "Run swarms of AI coding agents on one machine, each with its own ports, dev servers, database and simulator, emulator or browser. Works with…",
+          "version": "★3",
+          "updated_at": "2026-12-23T20:11:57Z",
+          "summary": "language: TypeScript",
+          "url": "https://github.com/north-star-hq/agentlane"
+        },
+        {
+          "kind": "repo",
+          "repo": "RevylAI/revyl-cli",
+          "title": "Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills",
+          "version": "★527",
+          "updated_at": "2026-12-23T20:09:21Z",
+          "summary": "language: Go",
+          "url": "https://github.com/RevylAI/revyl-cli"
+        },
+        {
+          "kind": "repo",
+          "repo": "rootnative/devhub",
+          "title": "Keep every Expo development build, and open any one on a simulator. A CLI and a local page for your EAS dev clients.",
+          "version": "★0",
+          "updated_at": "2026-12-23T20:05:00Z",
+          "summary": "language: TypeScript",
+          "url": "https://github.com/rootnative/devhub"
+        },
+        {
+          "kind": "repo",
           "repo": "ldakhoa/tether",
           "title": "The all-in-one device app for mobile developers and their coding agents: iOS simulators, iPhones, Android and Apple Watch, with an MCP serve…",
           "version": "★46",
-          "updated_at": "2026-12-23T19:53:00Z",
+          "updated_at": "2026-12-23T20:03:02Z",
           "summary": "language: Rust",
           "url": "https://github.com/ldakhoa/tether"
         },
@@ -591,28 +618,19 @@
           "kind": "repo",
           "repo": "aglose/apksim",
           "title": "Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",
-          "version": "★1254",
-          "updated_at": "2026-12-23T19:52:05Z",
+          "version": "★1255",
+          "updated_at": "2026-12-23T20:01:12Z",
           "summary": "language: Java",
           "url": "https://github.com/aglose/apksim"
         },
         {
           "kind": "repo",
-          "repo": "north-star-hq/agentlane",
-          "title": "Run swarms of AI coding agents on one machine, each with its own ports, dev servers, database and simulator, emulator or browser. Works with…",
-          "version": "★3",
-          "updated_at": "2026-12-23T19:50:02Z",
-          "summary": "language: TypeScript",
-          "url": "https://github.com/north-star-hq/agentlane"
-        },
-        {
-          "kind": "repo",
-          "repo": "mmadwn/gawport",
-          "title": "Android games and apps on a Mac, each in its own window. Swift + Metal client for Google's Android Emulator.",
-          "version": "★0",
-          "updated_at": "2026-12-23T19:48:52Z",
-          "summary": "language: Swift",
-          "url": "https://github.com/mmadwn/gawport"
+          "repo": "Aditya1404Sal/wasmdroid",
+          "title": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No …",
+          "version": "★2386",
+          "updated_at": "2026-12-23T19:53:12Z",
+          "summary": "language: JavaScript",
+          "url": "https://github.com/Aditya1404Sal/wasmdroid"
         },
         {
           "kind": "repo",
@@ -634,39 +652,21 @@
         },
         {
           "kind": "repo",
-          "repo": "RevylAI/revyl-cli",
-          "title": "Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills",
-          "version": "★527",
-          "updated_at": "2026-12-23T19:32:28Z",
-          "summary": "language: Go",
-          "url": "https://github.com/RevylAI/revyl-cli"
-        },
-        {
-          "kind": "repo",
           "repo": "jo-duchan/tapflow",
           "title": "Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing t…",
-          "version": "★2652",
+          "version": "★2653",
           "updated_at": "2026-12-23T19:25:10Z",
           "summary": "language: TypeScript",
           "url": "https://github.com/jo-duchan/tapflow"
         },
         {
           "kind": "repo",
-          "repo": "bmcreations/loupe",
-          "title": "The mobile device layer for AI agents. Test Android and iOS apps in parallel on real devices, emulators and simulators. Watch live in your b…",
-          "version": "★28",
-          "updated_at": "2026-12-23T19:12:17Z",
-          "summary": "language: Go",
-          "url": "https://github.com/bmcreations/loupe"
-        },
-        {
-          "kind": "repo",
-          "repo": "alexxbo/sdk-manager-for-android",
-          "title": "Mac app that replaces the Android SDK Manager and core of the Device Manager",
-          "version": "★1",
-          "updated_at": "2026-12-23T19:08:56Z",
-          "summary": "language: Swift",
-          "url": "https://github.com/alexxbo/sdk-manager-for-android"
+          "repo": "ModAVD/ModAVD",
+          "title": "Android emulator built from AOSP Android Emulator 37.2.10 with patches / 基于 AOSP Android Emulator 37.2.10 的安卓模拟器",
+          "version": "★123",
+          "updated_at": "2026-12-23T19:21:53Z",
+          "summary": "language: Python",
+          "url": "https://github.com/ModAVD/ModAVD"
         }
       ]
     }
