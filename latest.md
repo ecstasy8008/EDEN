@@ -1,72 +1,68 @@
 # GitHub Watch Feed — 最新動向
 
-- 生成日時: 2026-12-28 14:50 JST
+- 生成日時: 2026-12-29 01:08 JST
 - 対象期間: 直近48時間
 - 更新: GitHub Actions が6時間ごとに自動実行
 
 ## 1. PS5 ELF・自作ユーティリティ
 
-- [2026-12-28 14:46 JST] **jonathanccox/ps5-mypayloads**（Repo ★1） Collection of payloads
-  - language: -
-  - https://github.com/jonathanccox/ps5-mypayloads
-- [2026-12-28 14:20 JST] **itsPLK/ps5-payloads-mirror**（Repo ★255） 
-  - language: Python
-  - https://github.com/itsPLK/ps5-payloads-mirror
-- [2026-12-28 14:19 JST] **itsPLK/ps5-payloads-mirror**（Commit f9112b5） Auto-update payloads.json metadata
-  - https://github.com/itsPLK/ps5-payloads-mirror/commit/f9112b5d0d3d622b0a401eff2be3f8a95fa450b8
-- [2026-12-28 13:47 JST] **reyeschrisrandell-tech/kstuff-ng-p2k**（Repo ★0） Auto-updating PS5 Payload Manager feed for Pharaoh2k/kstuff-ng-p2k, including release payloads, SHA256 checksums, and Pharaoh2k avatar icon.
-  - language: -
-  - https://github.com/reyeschrisrandell-tech/kstuff-ng-p2k
-- [2026-12-28 13:47 JST] **kaledjohani09-netizen/-BrowserPS5-14.xx-14.23**（Repo ★1） Technical study for building a 14.23 BrowserPS5.exfat-compatible Overdrive via ps5-react, with workflows, payloads, and patches.
-  - language: Python
-  - https://github.com/kaledjohani09-netizen/-BrowserPS5-14.xx-14.23
-- [2026-12-28 13:34 JST] **ahac85/the-payload-lab**（Repo ★0） A central collection of PS5 payloads from trusted developers, featuring automatic updates, latest releases and tools for the PS5 homebrew co…
-  - language: Python
-  - https://github.com/ahac85/the-payload-lab
-- [2026-12-28 13:18 JST] **mateusgiordani/ps5-framegen-payloads**（Repo ★0） Catálogo de frame generation para PS5 Payload Manager, com links aos releases originais.
-  - language: Python
-  - https://github.com/mateusgiordani/ps5-framegen-payloads
-- [2026-12-28 13:17 JST] **MewX/netcat-ng**（Repo ★0） The modern Netcat Android client which does all the job you need for TCU/UCP and even elf payload transmissions on any devices like IoT, PS4…
-  - language: Kotlin
-  - https://github.com/MewX/netcat-ng
-- [2026-12-28 13:03 JST] **AnthonyM68/LogicToolsGTAVI**（Repo ★0） Interface de contrôle locale et outil de gestion de payloads et de patchs pour **GTAVI** (scène communautaire PS5).
-  - language: -
-  - https://github.com/AnthonyM68/LogicToolsGTAVI
-- [2026-12-28 13:03 JST] **Mugambi-Ian/ps5-14xx-launcher**（Repo ★0） Cross-platform PS5 14.xx exploit host, automated payload launcher, and homebrew CLI (ps5ctl)
-  - language: Python
-  - https://github.com/Mugambi-Ian/ps5-14xx-launcher
-- [2026-12-28 12:54 JST] **ps5-linux/ps5-linux-loader**（Repo ★709） Linux payload implementing HV exploits to run a custom bootloader
+- [2026-12-29 01:06 JST] **victorgmbraga/ps5-nano-store**（Repo ★2） On-console PS5 homebrew shortcut store & offline WebKit payload launchers
   - language: C
-  - https://github.com/ps5-linux/ps5-linux-loader
-- [2026-12-28 11:14 JST] **m7md301/PS5-Guard**（Repo ★1） PS5 Guard: a read-only tamper/diff scanner for jailbroken PS5 homebrew — baseline, diff, suspicious-file flags, Arabic web UI (payload ELF)
+  - https://github.com/victorgmbraga/ps5-nano-store
+- [2026-12-29 01:04 JST] **RaminEisapoor/RayanAfzar-PS5-Payload-Manager**（Repo ★0） 
+  - language: C
+  - https://github.com/RaminEisapoor/RayanAfzar-PS5-Payload-Manager
+- [2026-12-29 00:58 JST] **sumuen/qwrt-ps5-jailbreak**（Repo ★8） QWRT / OpenWrt 一体化 PS5 防更新 + 离线透明越狱托管 LuCI 插件（默认中文，支持切换英文；ElNino 14.00–14.42 + Relapse ≤13.60 + Payload Manager v0.6.6）
+  - language: JavaScript
+  - https://github.com/sumuen/qwrt-ps5-jailbreak
+- [2026-12-29 00:48 JST] **popking159/PS5-Screenshot-Studio**（Repo ★0） Silent, instant 1080p JPEG/PNG screenshot payload & live WebUI for jailbroken PS5 (FW 1.00-14.42) using direct in-process libSceAvcap2 captu…
+  - language: C
+  - https://github.com/popking159/PS5-Screenshot-Studio
+- [2026-12-29 00:34 JST] **skydoy/ps5-1422-pup-decrypt-unpack**（Repo ★5） PS5 14.22 PUP decrypt + unpack in a single payload (by KernelKatio88 & team: KernelKatio88, skydoy, OVERDRIVE)
+  - language: C
+  - https://github.com/skydoy/ps5-1422-pup-decrypt-unpack
+- [2026-12-29 00:22 JST] **arthur-moebios/ProsperoHub**（Repo ★0） Open-source, local-first PS5 homebrew management suite: saves, profiles, installed games, offline cheats and an informational catalog, serve…
+  - language: C++
+  - https://github.com/arthur-moebios/ProsperoHub
+- [2026-12-29 00:01 JST] **RDX-Sci01/PLDMGR_JSON**（Repo ★10） Custom Payload Repositories for PS5 Payload Manager
+  - language: Python
+  - https://github.com/RDX-Sci01/PLDMGR_JSON
+- [2026-12-28 23:47 JST] **kekec777/ps_pkgsender**（Repo ★3） All-in-one self-hosted PS5 game library and console manager with package installation, RetroArch, PS3 and Switch libraries, homebrew, payloa…
+  - language: JavaScript
+  - https://github.com/kekec777/ps_pkgsender
+- [2026-12-28 23:37 JST] **hiddenkernellab/PLM-Repository**（Repo ★3） HiddenKernel repository for PS5 Payload Manager
+  - language: Python
+  - https://github.com/hiddenkernellab/PLM-Repository
+- [2026-12-28 23:33 JST] **TheHuskinator/ps5-1442-payloads**（Repo ★0） Auto-updating PS5 FW 14.42 Payload Manager custom repository
+  - language: Python
+  - https://github.com/TheHuskinator/ps5-1442-payloads
+- [2026-12-28 22:33 JST] **m7md301/PS5-Guard**（Repo ★2） PS5 Guard: a read-only tamper/diff scanner for jailbroken PS5 homebrew — baseline, diff, suspicious-file flags, Arabic web UI (payload ELF)
   - language: HTML
   - https://github.com/m7md301/PS5-Guard
+- [2026-12-28 20:55 JST] **MewX/netcat-ng**（Repo ★1） The modern Netcat Android client which does all the job you need for TCU/UDP and even elf payload transmissions on any devices like IoT, PS4…
+  - language: Kotlin
+  - https://github.com/MewX/netcat-ng
+- [2026-12-28 20:40 JST] **hsdutra/elf-launcher-config-sync**（Repo ★0） Personal ELF Launcher fork with PS5 configuration persistence and AutoPayload synchronization
+  - language: HTML
+  - https://github.com/hsdutra/elf-launcher-config-sync
+- [2026-12-28 20:37 JST] **X-F1REBALL-X/elf-launcher**（Repo ★25） Home screen and browser ELF payload launcher for a jailbroken PS5.
+  - language: HTML
+  - https://github.com/X-F1REBALL-X/elf-launcher
+- [2026-12-28 19:26 JST] **HSgod/ViceTuner**（Repo ★1000） Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]
+  - language: C
+  - https://github.com/HSgod/ViceTuner
+- [2026-12-28 16:34 JST] **LenonART/Todo-en-UNO**（Repo ★12） Todo en UNO by LenonART: Spotify y radio propia en la rueda de GTA VI (PS5) + ps5debug-NG, Frame Gen NEXT y Leonida en un solo ELF. Créditos…
+  - language: C
+  - https://github.com/LenonART/Todo-en-UNO
+- [2026-12-28 15:20 JST] **lucaszhongsj/ps5-payloads-atlas**（Commit b240ce4） chore: refresh catalogue
+  - https://github.com/lucaszhongsj/ps5-payloads-atlas/commit/b240ce4451159581bcbc8b30449144eb337663d1
+- [2026-12-28 14:19 JST] **itsPLK/ps5-payloads-mirror**（Commit f9112b5） Auto-update payloads.json metadata
+  - https://github.com/itsPLK/ps5-payloads-mirror/commit/f9112b5d0d3d622b0a401eff2be3f8a95fa450b8
 - [2026-12-28 10:19 JST] **morsyfadl/ps5-elfs**（Repo ★0） PS5 elfs Dashboard: all your PS5 payload web pages (Payload Manager, Kraken Mount, HearBridge…) in one Android app. Also a Payload Manager s…
   - language: Java
   - https://github.com/morsyfadl/ps5-elfs
-- [2026-12-28 08:09 JST] **XyraL/XS-GTA6-PS5**（Repo ★3） GTA 6 story mode mod menu for jailbroken PS5. V2 (01.002.001) and V3 (01.003.001) on firmware 14.40 to 14.42, PKG and retail copies. One .el…
-  - language: C++
-  - https://github.com/XyraL/XS-GTA6-PS5
 - [2026-12-28 07:13 JST] **lucaszhongsj/ps5-payloads-atlas**（Commit 663e29d） chore: refresh catalogue
   - https://github.com/lucaszhongsj/ps5-payloads-atlas/commit/663e29d941b68024a82ff1d4c9bcb7da4c473c97
-- [2026-12-28 07:01 JST] **x-1de/ProsperoTorrent**（Repo ★0） Torrent manager and homebrew installer for PS5 (ELF payload)
-  - language: C++
-  - https://github.com/x-1de/ProsperoTorrent
-- [2026-12-28 04:26 JST] **LenonART/Todo-en-UNO**（Repo ★8） Todo en UNO by LenonART: Spotify y radio propia en la rueda de GTA VI (PS5) + ps5debug-NG, Frame Gen NEXT y Leonida en un solo ELF. Créditos…
-  - language: C
-  - https://github.com/LenonART/Todo-en-UNO
-- [2026-12-28 04:11 JST] **whydouwa3595/whydouwa3595.github.io**（Repo ★0） Activate the PS5 Welcome Hub on firmware 10.00–13.60 with this ELF payload for compatible payload loaders.
-  - language: Python
-  - https://github.com/whydouwa3595/whydouwa3595.github.io
-- [2026-12-28 04:07 JST] **maorgranot1/my-ps5-payloads**（Repo ★0） Serve my own pldmgr.elf remote paths
-  - language: Python
-  - https://github.com/maorgranot1/my-ps5-payloads
-- [2026-12-28 01:22 JST] **novaclast/hypernova-ps5**（Repo ★0） Todo para tu PS5 desde Windows o Android y por la red: ayuda a activar el jailbreak, instala homebrew, .pkg, .ffpkg, .exfat y .ffpfsc, copia…
-  - language: Python
-  - https://github.com/novaclast/hypernova-ps5
-- [2026-12-28 00:05 JST] **dsancalm/ps5-force-120hz**（Repo ★0） Payload ELF independiente para PS5 (jailbreak) que solo fuerza 120Hz en juegos. Fork reducido de ps-patch-system (Apache-2.0).
-  - language: C++
-  - https://github.com/dsancalm/ps5-force-120hz
 - [2026-12-27 22:09 JST] **lucaszhongsj/ps5-payloads-atlas**（Commit 8d5e06e） chore: refresh catalogue
   - https://github.com/lucaszhongsj/ps5-payloads-atlas/commit/8d5e06e6e16a226cf2110d692c9bbe2645cbbaf4
 - [2026-12-27 14:39 JST] **lucaszhongsj/ps5-payloads-atlas**（Commit 554f22c） chore: refresh catalogue
@@ -75,50 +71,55 @@
   - https://github.com/itsPLK/ps5-payloads-mirror/commit/83dc38a7236404546aebc2876dfadb3b635ef08b
 - [2026-12-27 06:46 JST] **lucaszhongsj/ps5-payloads-atlas**（Commit 2a7f46f） chore: refresh catalogue
   - https://github.com/lucaszhongsj/ps5-payloads-atlas/commit/2a7f46f2bcbf9092f8914569b37c6ca975a8af74
-- [2026-12-26 21:57 JST] **lucaszhongsj/ps5-payloads-atlas**（Commit 04f388d） chore: refresh catalogue
-  - https://github.com/lucaszhongsj/ps5-payloads-atlas/commit/04f388d492cd3ba251b248cd7158651f0590b2dd
 
 ## 2. エミュレータ関連
 
+- [2026-12-29 01:02 JST] **PCSX2/pcsx2**（PR #15392） PAD: Update to latest controller database
+  - state: open
+  - https://github.com/PCSX2/pcsx2/pull/15392
+- [2026-12-28 21:58 JST] **shadps4-emu/shadPS4**（Release Pre-release-shadPS4-2026-12-28-d4d90f3e2d2ae4fe396c881f36c6590278020256） Pre-release-shadPS4-2026-12-28-d4d90f3
+  - Full Changelog: [v.0.22.0...d4d90f3](https://github.com/shadps4-emu/shadPS4/compare/v.0.22.0...d4d90f3e2d2ae4fe396c881f36c6590278020256)
+  - https://github.com/shadps4-emu/shadPS4/releases/tag/Pre-release-shadPS4-2026-12-28-d4d90f3e2d2ae4fe396c881f36c6590278020256
+- [2026-12-28 21:54 JST] **shadps4-emu/shadPS4**（PR #5847） liverpool: Separate indirect args base for graphics and compute
+  - state: open
+  - https://github.com/shadps4-emu/shadPS4/pull/5847
+- [2026-12-28 21:46 JST] **shadps4-emu/shadPS4**（PR #5856） gnmdriver: Implement sceGnmInsertSetColorMarker
+  - state: open
+  - https://github.com/shadps4-emu/shadPS4/pull/5856
+- [2026-12-28 21:46 JST] **shadps4-emu/shadPS4**（PR #5853） texture_cache: Expand 3D images that only grew in depth
+  - state: open
+  - https://github.com/shadps4-emu/shadPS4/pull/5853
+- [2026-12-28 21:45 JST] **shadps4-emu/shadPS4**（PR #5869） shader_recompiler: Clear unused bits of SharedMemory::Flags
+  - state: closed (merged)
+  - https://github.com/shadps4-emu/shadPS4/pull/5869
+- [2026-12-28 21:44 JST] **shadps4-emu/shadPS4**（Commit d4d90f3） shader_recompiler: Clear unused bits of SharedMemory::Flags (#5869)
+  - https://github.com/shadps4-emu/shadPS4/commit/d4d90f3e2d2ae4fe396c881f36c6590278020256
+- [2026-12-28 21:25 JST] **shadps4-emu/shadPS4**（PR #5794） VSH
+  - state: open
+  - https://github.com/shadps4-emu/shadPS4/pull/5794
+- [2026-12-28 20:01 JST] **shadps4-emu/shadPS4**（PR #5844） ime: Keep the keyboard separate from the controller
+  - state: open
+  - https://github.com/shadps4-emu/shadPS4/pull/5844
+- [2026-12-28 19:14 JST] **shadps4-emu/shadPS4**（PR #5864） usbstorage: Mount requested USB directories dynamically
+  - state: closed (merged)
+  - https://github.com/shadps4-emu/shadPS4/pull/5864
+- [2026-12-28 19:11 JST] **shadps4-emu/shadPS4**（PR #5854） vulkan: Fix compute shaders and storage images on Intel Mesa
+  - state: closed
+  - https://github.com/shadps4-emu/shadPS4/pull/5854
+- [2026-12-28 19:11 JST] **shadps4-emu/shadPS4**（Commit b13605d） usbstorage: Mount requested USB directories dynamically (#5864)
+  - https://github.com/shadps4-emu/shadPS4/commit/b13605d6b16d4619f58b71b8ec3c042f14cd64a7
+- [2026-12-28 17:27 JST] **shadps4-emu/shadPS4**（PR #5881） fix 7.1 channel-order
+  - state: open
+  - https://github.com/shadps4-emu/shadPS4/pull/5881
 - [2026-12-28 13:24 JST] **PCSX2/pcsx2**（PR #15391） Deps/gha: Bump softprops/action-gh-release from 3.0.0 to 3.1.1 in the ci-deps group
   - state: open
   - https://github.com/PCSX2/pcsx2/pull/15391
-- [2026-12-28 13:14 JST] **shadps4-emu/shadPS4**（PR #5213） texture_cache: Raise max image views
-  - state: closed
-  - https://github.com/shadps4-emu/shadPS4/pull/5213
 - [2026-12-28 12:31 JST] **PCSX2/pcsx2**（PR #15390） GameDB: Add&Fix JP Titles
   - state: open
   - https://github.com/PCSX2/pcsx2/pull/15390
-- [2026-12-28 11:41 JST] **shadps4-emu/shadPS4**（PR #5834） video_core: readback tiled images
-  - state: open
-  - https://github.com/shadps4-emu/shadPS4/pull/5834
-- [2026-12-28 11:30 JST] **shadps4-emu/shadPS4**（PR #5880） module: fix libSceNpScore module name
-  - state: open
-  - https://github.com/shadps4-emu/shadPS4/pull/5880
 - [2026-12-28 10:47 JST] **PCSX2/pcsx2**（PR #15041） GS:TC: Add dumping of a texture cache summary for debugging.
   - state: open
   - https://github.com/PCSX2/pcsx2/pull/15041
-- [2026-12-28 10:23 JST] **shadps4-emu/shadPS4**（PR #317） Fix macOS builds
-  - state: closed (merged)
-  - https://github.com/shadps4-emu/shadPS4/pull/317
-- [2026-12-28 10:23 JST] **shadps4-emu/shadPS4**（PR #320） Misc Fixes 7
-  - state: closed (merged)
-  - https://github.com/shadps4-emu/shadPS4/pull/320
-- [2026-12-28 10:22 JST] **shadps4-emu/shadPS4**（PR #352） Better logo for shadPS4
-  - state: closed (merged)
-  - https://github.com/shadps4-emu/shadPS4/pull/352
-- [2026-12-28 10:22 JST] **shadps4-emu/shadPS4**（PR #393） vk_instance.cpp: Prefer device with most recent ApiVersion
-  - state: closed
-  - https://github.com/shadps4-emu/shadPS4/pull/393
-- [2026-12-28 10:22 JST] **shadps4-emu/shadPS4**（PR #677） [macOS] Place `shadPS4/user` folder in `Application Support`
-  - state: closed (merged)
-  - https://github.com/shadps4-emu/shadPS4/pull/677
-- [2026-12-28 10:22 JST] **shadps4-emu/shadPS4**（PR #712） Use standard user paths thanks to SDL
-  - state: closed
-  - https://github.com/shadps4-emu/shadPS4/pull/712
-- [2026-12-28 10:22 JST] **shadps4-emu/shadPS4**（PR #720） Preserve flags on some patched instructions
-  - state: closed (merged)
-  - https://github.com/shadps4-emu/shadPS4/pull/720
 - [2026-12-28 09:59 JST] **PCSX2/pcsx2**（Release v2.9.269） v2.9.269
   - - [MTVU/MTGS: Improve structure access cross-thread](https://github.com/PCSX2/pcsx2/pull/15376)
   - https://github.com/PCSX2/pcsx2/releases/tag/v2.9.269
@@ -142,113 +143,105 @@
 - [2026-12-27 23:30 JST] **PCSX2/pcsx2**（PR #15343） QT :remove forum button and information
   - state: open
   - https://github.com/PCSX2/pcsx2/pull/15343
-- [2026-12-27 20:18 JST] **PCSX2/pcsx2**（Release v2.9.266） v2.9.266
-  - - [GS:HW: Fix compiler unused variable warning.](https://github.com/PCSX2/pcsx2/pull/15385)
-  - https://github.com/PCSX2/pcsx2/releases/tag/v2.9.266
-- [2026-12-27 07:23 JST] **shadps4-emu/shadPS4**（Release Pre-release-shadPS4-2026-12-26-cc8e0583ecf37cfe1f6c48934e055ba8bda1196c） Pre-release-shadPS4-2026-12-26-cc8e058
-  - Full Changelog: [v.0.22.0...cc8e058](https://github.com/shadps4-emu/shadPS4/compare/v.0.22.0...cc8e0583ecf37cfe1f6c48934e055ba8bda1196c)
-  - https://github.com/shadps4-emu/shadPS4/releases/tag/Pre-release-shadPS4-2026-12-26-cc8e0583ecf37cfe1f6c48934e055ba8bda1196c
-- [2026-12-27 07:08 JST] **shadps4-emu/shadPS4**（Commit cc8e058） ajm: fix context destructor (#5878)
-  - https://github.com/shadps4-emu/shadPS4/commit/cc8e0583ecf37cfe1f6c48934e055ba8bda1196c
 
 ## 3. Muse関連（Meta AI）
 
-- [2026-12-28 14:43 JST] **AdityaRaj2434/awesome-muse-ai-skills**（Repo ★21） 58 battle-tested agent skills that turn Muse AI into a video studio, voice lab, 3D workshop & engineering team — with copy-paste install gui…
-  - language: -
-  - https://github.com/AdityaRaj2434/awesome-muse-ai-skills
-- [2026-12-28 14:39 JST] **aarondingxq-web/muse-preference-prompts**（Repo ★0） 
-  - language: -
-  - https://github.com/aarondingxq-web/muse-preference-prompts
-- [2026-12-28 14:36 JST] **aarondingxq-web/muse-anyone-prompts**（Repo ★0） 
-  - language: -
-  - https://github.com/aarondingxq-web/muse-anyone-prompts
-- [2026-12-28 13:55 JST] **istiakrahman15/muse-ai-skills**（Repo ★0） Muse AI skills — 100+ curated skills for Meta's Muse AI assistant. Paste the repo link to Muse and say install.
-  - language: Python
-  - https://github.com/istiakrahman15/muse-ai-skills
-- [2026-12-28 13:51 JST] **aicodedecode/awesome-muse-skills**（Repo ★1042） 3,485 agent skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravi…
-  - language: Python
-  - https://github.com/aicodedecode/awesome-muse-skills
-- [2026-12-28 13:49 JST] **Pokrek2709/sentinel-bounty**（Repo ★0） An AI-powered bug bounty orchestration system designed for Meta Muse Secure VM, featuring environment detection, scope management, policy en…
-  - language: JavaScript
-  - https://github.com/Pokrek2709/sentinel-bounty
-- [2026-12-28 12:28 JST] **GJR787878/muse-launcher-gecko**（Repo ★0） Muse 多账号启动器（内置 Firefox GeckoView 内核）| Muse multi-account Android launcher powered by built-in GeckoView — no system WebView compatibility is…
-  - language: Java
-  - https://github.com/GJR787878/muse-launcher-gecko
-- [2026-12-28 12:08 JST] **lucaisgrowing/muse-switcher**（Repo ★238） Ultra-light native desktop client (macOS & Windows) for Meta Muse (muse.ai): isolated multi-account switching, live quota handoff, E2EE mobi…
+- [2026-12-29 00:23 JST] **lucaisgrowing/muse-switcher**（Repo ★266） Ultra-light native desktop client (macOS & Windows) for Meta Muse (muse.ai): isolated multi-account switching, live quota handoff, E2EE mobi…
   - language: TypeScript
   - https://github.com/lucaisgrowing/muse-switcher
-- [2026-12-28 12:06 JST] **ffroliva/musectl**（Repo ★5） Meta Muse CLI and MCP server: generate speech, images and video from the terminal with your own account. Not affiliated with Meta.
-  - language: Python
-  - https://github.com/ffroliva/musectl
-- [2026-12-28 11:25 JST] **Cloudscape280/ChatGPT-WeChat-MuseAI-Bridge**（Repo ★1） Connect ChatGPT Dot and Muse AI to WeChat via MCP Events. Secure multi-agent routing; roadmap for subscription-first agent orchestration, sh…
+- [2026-12-28 23:55 JST] **Pokrek2709/sentinel-bounty**（Repo ★0） An AI-powered bug bounty orchestration system designed for Meta Muse Secure VM, featuring environment detection, scope management, policy en…
+  - language: JavaScript
+  - https://github.com/Pokrek2709/sentinel-bounty
+- [2026-12-28 23:47 JST] **MuseAiBot/Muse-Number-Three-Plus-Three**（Repo ★0） Desktop Buddy grown up: all six Muse sessions, Surf Fed browser mode with every link inside the app, local voice dictation and text to speec…
+  - language: JavaScript
+  - https://github.com/MuseAiBot/Muse-Number-Three-Plus-Three
+- [2026-12-28 23:03 JST] **GJR787878/muse-launcher-gecko**（Repo ★0） Muse 多账号启动器（内置 Firefox GeckoView 内核）| Muse multi-account Android launcher powered by built-in GeckoView — no system WebView compatibility is…
+  - language: Java
+  - https://github.com/GJR787878/muse-launcher-gecko
+- [2026-12-28 22:50 JST] **Cloudscape280/ChatGPT-WeChat-MuseAI-Bridge**（Repo ★1） Connect ChatGPT Dot and Muse AI to WeChat via MCP Events. Secure multi-agent routing; roadmap for subscription-first agent orchestration, sh…
   - language: -
   - https://github.com/Cloudscape280/ChatGPT-WeChat-MuseAI-Bridge
+- [2026-12-28 20:59 JST] **RiccardoTOTI/strata-metal**（Repo ★8） Optimized Apple Silicon Metal 4 inference engine for Qwen4-35B-A3B - NemoChonk-Nano-95B-A7B - Muse Glimmer 1.5 30B on 24 GB Macs — more effi…
+  - language: Python
+  - https://github.com/RiccardoTOTI/strata-metal
+- [2026-12-28 20:59 JST] **MuseAiBot/MuseAi-Muse-Math**（Repo ★0） Muse math: Git-FED's batch-number method for agent work. When numbers do not multiply straight, preserve every number by assigning each one …
+  - language: Python
+  - https://github.com/MuseAiBot/MuseAi-Muse-Math
+- [2026-12-28 20:49 JST] **DongYu-Peace/muse-quickstart-zh-en**（Repo ★0） Unofficial bilingual guide to getting started with Muse and redeeming a referral code. Muse 中英文入门与邀请码兑换指南
+  - language: HTML
+  - https://github.com/DongYu-Peace/muse-quickstart-zh-en
+- [2026-12-28 20:05 JST] **mezum/muse-chat-space**（Repo ★0） 
+  - language: TypeScript
+  - https://github.com/mezum/muse-chat-space
+- [2026-12-28 19:16 JST] **laihuyha/muse-gateway**（Repo ★1） Gateway Rust chạy trên máy: biến muse.ai và model local thành API kiểu OpenAI, Anthropic và MCP
+  - language: Rust
+  - https://github.com/laihuyha/muse-gateway
 
 ## 4. Android / 自作・ツール関連
 
-- [2026-12-28 14:47 JST] **delfrinandopranata/open-simulator**（Repo ★0） Free iOS, Android and browser simulators for cloud coding agents
-  - language: JavaScript
-  - https://github.com/delfrinandopranata/open-simulator
-- [2026-12-28 14:34 JST] **aglose/apksim**（Repo ★1486） Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.
-  - language: Java
-  - https://github.com/aglose/apksim
-- [2026-12-28 14:06 JST] **nassim-arifette/mobile-runner**（Repo ★55） Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.
-  - language: Rust
-  - https://github.com/nassim-arifette/mobile-runner
-- [2026-12-28 13:40 JST] **nhuat-muynh/Andy-Emulator-Windows-Setup**（Repo ★69） Andy Android Emulator 2026 Setup Guide for Windows 11 and 10 Install Tips
-  - language: HTML
-  - https://github.com/nhuat-muynh/Andy-Emulator-Windows-Setup
-- [2026-12-28 13:34 JST] **ihsanakbay/peekwire**（Repo ★0） Free, open-source HTTP(S) debugging proxy for macOS. Inspect, mock, pause and reroute traffic from iOS Simulators, Android emulators and Mac…
-  - language: Rust
-  - https://github.com/ihsanakbay/peekwire
-- [2026-12-28 13:32 JST] **ModAVD/ModAVDExtras**（Repo ★0） 给 MAA、MaaFramework 等自动化框架用的截图和输入库 / Capture and input library for automation tools such as MAA and MaaFramework
-  - language: C
-  - https://github.com/ModAVD/ModAVDExtras
-- [2026-12-28 13:16 JST] **vibeview/skills**（Repo ★4） MCP server and agent skills for coding agents: cloud iOS simulators, Android emulators, Apple TV, Android TV, real Roku and Samsung/LG TVs. …
+- [2026-12-29 01:04 JST] **vibeview/skills**（Repo ★4） MCP server and agent skills for coding agents: cloud iOS simulators, Android emulators, Apple TV, Android TV, real Roku and Samsung/LG TVs. …
   - language: -
   - https://github.com/vibeview/skills
-- [2026-12-28 13:06 JST] **alexxbo/dibs**（Repo ★1） Keep coding agents on one Mac off the same simulator, emulator or port
+- [2026-12-29 01:03 JST] **jo-duchan/tapflow**（Repo ★2731） Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing t…
+  - language: TypeScript
+  - https://github.com/jo-duchan/tapflow
+- [2026-12-29 01:03 JST] **RevylAI/revyl-cli**（Repo ★528） Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
+  - language: Go
+  - https://github.com/RevylAI/revyl-cli
+- [2026-12-29 01:02 JST] **alexxbo/dibs**（Repo ★1） Keep coding agents on one Mac off the same simulator, emulator or port
   - language: TypeScript
   - https://github.com/alexxbo/dibs
-- [2026-12-28 12:58 JST] **ailtonvivaz/trail**（Repo ★27） Mac app, CLI and MCP server to see, drive and inspect iOS Simulators, Android emulators and real iPhones and Android phones, for you and you…
+- [2026-12-29 00:59 JST] **delfrinandopranata/open-simulator**（Repo ★0） Free iOS, Android and browser simulators for cloud coding agents
+  - language: JavaScript
+  - https://github.com/delfrinandopranata/open-simulator
+- [2026-12-29 00:55 JST] **jorotodorovv/agenthaul**（Repo ★1） Haul heavy dev work off your laptop
+  - language: TypeScript
+  - https://github.com/jorotodorovv/agenthaul
+- [2026-12-29 00:48 JST] **ldakhoa/tether**（Repo ★53） Mirror and control iOS simulators, iPhones and Android from your Mac or browser. MCP server and CLI for AI coding agents, plus a self-hosted…
   - language: Rust
-  - https://github.com/ailtonvivaz/trail
-- [2026-12-28 12:54 JST] **Wolklaw/AndroidBox**（Repo ★272） An ad-free Android emulator for Windows and Linux. Google Play, game controls, controllers, macros and multiple instances.
-  - language: Python
-  - https://github.com/Wolklaw/AndroidBox
+  - https://github.com/ldakhoa/tether
+- [2026-12-29 00:43 JST] **ghostoftheeleven/KitsuneMask**（Repo ★0） Independent Kitsune Mask revival based on Magisk 31.1 · Android manager, module compatibility and emulator testing
+  - language: Kotlin
+  - https://github.com/ghostoftheeleven/KitsuneMask
+- [2026-12-29 00:41 JST] **callstack/agent-device**（Repo ★5913） Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop a…
+  - language: TypeScript
+  - https://github.com/callstack/agent-device
+- [2026-12-29 00:22 JST] **aglose/apksim**（Repo ★1524） Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.
+  - language: Java
+  - https://github.com/aglose/apksim
 
 ## 前回からの主な変化（差分サマリー）
 
-- 新規: **jonathanccox/ps5-mypayloads**（Repo ★1）Collection of payloads — https://github.com/jonathanccox/ps5-mypayloads
-- 新規: **itsPLK/ps5-payloads-mirror**（Repo ★255） — https://github.com/itsPLK/ps5-payloads-mirror
-- 新規: **itsPLK/ps5-payloads-mirror**（Commit f9112b5）Auto-update payloads.json metadata — https://github.com/itsPLK/ps5-payloads-mirror/commit/f9112b5d0d3d622b0a401eff2be3f8a95fa450b8
-- 新規: **reyeschrisrandell-tech/kstuff-ng-p2k**（Repo ★0）Auto-updating PS5 Payload Manager feed for Pharaoh2k/kstuff-ng-p2k, including release payloads, SHA256 checksums, and Pharaoh2k avatar icon. — https://github.com/reyeschrisrandell-tech/kstuff-ng-p2k
-- 新規: **kaledjohani09-netizen/-BrowserPS5-14.xx-14.23**（Repo ★1）Technical study for building a 14.23 BrowserPS5.exfat-compatible Overdrive via ps5-react, with workflows, payloads, and patches. — https://github.com/kaledjohani09-netizen/-BrowserPS5-14.xx-14.23
-- 新規: **ahac85/the-payload-lab**（Repo ★0）A central collection of PS5 payloads from trusted developers, featuring automatic updates, latest releases and tools for the PS5 homebrew co… — https://github.com/ahac85/the-payload-lab
-- 新規: **AnthonyM68/LogicToolsGTAVI**（Repo ★0）Interface de contrôle locale et outil de gestion de payloads et de patchs pour **GTAVI** (scène communautaire PS5). — https://github.com/AnthonyM68/LogicToolsGTAVI
-- 新規: **Mugambi-Ian/ps5-14xx-launcher**（Repo ★0）Cross-platform PS5 14.xx exploit host, automated payload launcher, and homebrew CLI (ps5ctl) — https://github.com/Mugambi-Ian/ps5-14xx-launcher
-- 新規: **ps5-linux/ps5-linux-loader**（Repo ★709）Linux payload implementing HV exploits to run a custom bootloader — https://github.com/ps5-linux/ps5-linux-loader
-- 新規: **m7md301/PS5-Guard**（Repo ★1）PS5 Guard: a read-only tamper/diff scanner for jailbroken PS5 homebrew — baseline, diff, suspicious-file flags, Arabic web UI (payload ELF) — https://github.com/m7md301/PS5-Guard
-- 新規: **XyraL/XS-GTA6-PS5**（Repo ★3）GTA 6 story mode mod menu for jailbroken PS5. V2 (01.002.001) and V3 (01.003.001) on firmware 14.40 to 14.42, PKG and retail copies. One .el… — https://github.com/XyraL/XS-GTA6-PS5
-- 新規: **lucaszhongsj/ps5-payloads-atlas**（Commit 663e29d）chore: refresh catalogue — https://github.com/lucaszhongsj/ps5-payloads-atlas/commit/663e29d941b68024a82ff1d4c9bcb7da4c473c97
-- 新規: **LenonART/Todo-en-UNO**（Repo ★8）Todo en UNO by LenonART: Spotify y radio propia en la rueda de GTA VI (PS5) + ps5debug-NG, Frame Gen NEXT y Leonida en un solo ELF. Créditos… — https://github.com/LenonART/Todo-en-UNO
-- 新規: **PCSX2/pcsx2**（PR #15391）Deps/gha: Bump softprops/action-gh-release from 3.0.0 to 3.1.1 in the ci-deps group — https://github.com/PCSX2/pcsx2/pull/15391
-- 新規: **shadps4-emu/shadPS4**（PR #5213）texture_cache: Raise max image views — https://github.com/shadps4-emu/shadPS4/pull/5213
-- 新規: **PCSX2/pcsx2**（PR #15390）GameDB: Add&Fix JP Titles — https://github.com/PCSX2/pcsx2/pull/15390
-- 新規: **shadps4-emu/shadPS4**（PR #5834）video_core: readback tiled images — https://github.com/shadps4-emu/shadPS4/pull/5834
-- 新規: **shadps4-emu/shadPS4**（PR #5880）module: fix libSceNpScore module name — https://github.com/shadps4-emu/shadPS4/pull/5880
-- 新規: **shadps4-emu/shadPS4**（PR #317）Fix macOS builds — https://github.com/shadps4-emu/shadPS4/pull/317
-- 新規: **shadps4-emu/shadPS4**（PR #320）Misc Fixes 7 — https://github.com/shadps4-emu/shadPS4/pull/320
-- 新規: **shadps4-emu/shadPS4**（PR #352）Better logo for shadPS4 — https://github.com/shadps4-emu/shadPS4/pull/352
-- 新規: **shadps4-emu/shadPS4**（PR #393）vk_instance.cpp: Prefer device with most recent ApiVersion — https://github.com/shadps4-emu/shadPS4/pull/393
-- 新規: **shadps4-emu/shadPS4**（PR #677）[macOS] Place `shadPS4/user` folder in `Application Support` — https://github.com/shadps4-emu/shadPS4/pull/677
-- 新規: **shadps4-emu/shadPS4**（PR #712）Use standard user paths thanks to SDL — https://github.com/shadps4-emu/shadPS4/pull/712
-- 新規: **shadps4-emu/shadPS4**（PR #720）Preserve flags on some patched instructions — https://github.com/shadps4-emu/shadPS4/pull/720
-- 新規: **PCSX2/pcsx2**（Release v2.9.269）v2.9.269 — https://github.com/PCSX2/pcsx2/releases/tag/v2.9.269
-- 新規: **PCSX2/pcsx2**（PR #15388）Qt: Update Base Translation — https://github.com/PCSX2/pcsx2/pull/15388
-- 新規: **PCSX2/pcsx2**（Commit 770440a）[ci skip] Qt: Update Base Translation. — https://github.com/PCSX2/pcsx2/commit/770440a17e73f2744ce5b987124de988baf7b8a5
-- 新規: **AdityaRaj2434/awesome-muse-ai-skills**（Repo ★21）58 battle-tested agent skills that turn Muse AI into a video studio, voice lab, 3D workshop & engineering team — with copy-paste install gui… — https://github.com/AdityaRaj2434/awesome-muse-ai-skills
-- 新規: **aarondingxq-web/muse-preference-prompts**（Repo ★0） — https://github.com/aarondingxq-web/muse-preference-prompts
+- 新規: **victorgmbraga/ps5-nano-store**（Repo ★2）On-console PS5 homebrew shortcut store & offline WebKit payload launchers — https://github.com/victorgmbraga/ps5-nano-store
+- 新規: **RaminEisapoor/RayanAfzar-PS5-Payload-Manager**（Repo ★0） — https://github.com/RaminEisapoor/RayanAfzar-PS5-Payload-Manager
+- 新規: **sumuen/qwrt-ps5-jailbreak**（Repo ★8）QWRT / OpenWrt 一体化 PS5 防更新 + 离线透明越狱托管 LuCI 插件（默认中文，支持切换英文；ElNino 14.00–14.42 + Relapse ≤13.60 + Payload Manager v0.6.6） — https://github.com/sumuen/qwrt-ps5-jailbreak
+- 新規: **popking159/PS5-Screenshot-Studio**（Repo ★0）Silent, instant 1080p JPEG/PNG screenshot payload & live WebUI for jailbroken PS5 (FW 1.00-14.42) using direct in-process libSceAvcap2 captu… — https://github.com/popking159/PS5-Screenshot-Studio
+- 新規: **skydoy/ps5-1422-pup-decrypt-unpack**（Repo ★5）PS5 14.22 PUP decrypt + unpack in a single payload (by KernelKatio88 & team: KernelKatio88, skydoy, OVERDRIVE) — https://github.com/skydoy/ps5-1422-pup-decrypt-unpack
+- 新規: **arthur-moebios/ProsperoHub**（Repo ★0）Open-source, local-first PS5 homebrew management suite: saves, profiles, installed games, offline cheats and an informational catalog, serve… — https://github.com/arthur-moebios/ProsperoHub
+- 新規: **RDX-Sci01/PLDMGR_JSON**（Repo ★10）Custom Payload Repositories for PS5 Payload Manager — https://github.com/RDX-Sci01/PLDMGR_JSON
+- 新規: **kekec777/ps_pkgsender**（Repo ★3）All-in-one self-hosted PS5 game library and console manager with package installation, RetroArch, PS3 and Switch libraries, homebrew, payloa… — https://github.com/kekec777/ps_pkgsender
+- 新規: **hiddenkernellab/PLM-Repository**（Repo ★3）HiddenKernel repository for PS5 Payload Manager — https://github.com/hiddenkernellab/PLM-Repository
+- 新規: **TheHuskinator/ps5-1442-payloads**（Repo ★0）Auto-updating PS5 FW 14.42 Payload Manager custom repository — https://github.com/TheHuskinator/ps5-1442-payloads
+- 新規: **m7md301/PS5-Guard**（Repo ★2）PS5 Guard: a read-only tamper/diff scanner for jailbroken PS5 homebrew — baseline, diff, suspicious-file flags, Arabic web UI (payload ELF) — https://github.com/m7md301/PS5-Guard
+- 新規: **MewX/netcat-ng**（Repo ★1）The modern Netcat Android client which does all the job you need for TCU/UDP and even elf payload transmissions on any devices like IoT, PS4… — https://github.com/MewX/netcat-ng
+- 新規: **hsdutra/elf-launcher-config-sync**（Repo ★0）Personal ELF Launcher fork with PS5 configuration persistence and AutoPayload synchronization — https://github.com/hsdutra/elf-launcher-config-sync
+- 新規: **X-F1REBALL-X/elf-launcher**（Repo ★25）Home screen and browser ELF payload launcher for a jailbroken PS5. — https://github.com/X-F1REBALL-X/elf-launcher
+- 新規: **HSgod/ViceTuner**（Repo ★1000）Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf] — https://github.com/HSgod/ViceTuner
+- 新規: **LenonART/Todo-en-UNO**（Repo ★12）Todo en UNO by LenonART: Spotify y radio propia en la rueda de GTA VI (PS5) + ps5debug-NG, Frame Gen NEXT y Leonida en un solo ELF. Créditos… — https://github.com/LenonART/Todo-en-UNO
+- 新規: **lucaszhongsj/ps5-payloads-atlas**（Commit b240ce4）chore: refresh catalogue — https://github.com/lucaszhongsj/ps5-payloads-atlas/commit/b240ce4451159581bcbc8b30449144eb337663d1
+- 新規: **PCSX2/pcsx2**（PR #15392）PAD: Update to latest controller database — https://github.com/PCSX2/pcsx2/pull/15392
+- 新規: **shadps4-emu/shadPS4**（Release Pre-release-shadPS4-2026-12-28-d4d90f3e2d2ae4fe396c881f36c6590278020256）Pre-release-shadPS4-2026-12-28-d4d90f3 — https://github.com/shadps4-emu/shadPS4/releases/tag/Pre-release-shadPS4-2026-12-28-d4d90f3e2d2ae4fe396c881f36c6590278020256
+- 新規: **shadps4-emu/shadPS4**（PR #5847）liverpool: Separate indirect args base for graphics and compute — https://github.com/shadps4-emu/shadPS4/pull/5847
+- 新規: **shadps4-emu/shadPS4**（PR #5856）gnmdriver: Implement sceGnmInsertSetColorMarker — https://github.com/shadps4-emu/shadPS4/pull/5856
+- 新規: **shadps4-emu/shadPS4**（PR #5853）texture_cache: Expand 3D images that only grew in depth — https://github.com/shadps4-emu/shadPS4/pull/5853
+- 新規: **shadps4-emu/shadPS4**（PR #5869）shader_recompiler: Clear unused bits of SharedMemory::Flags — https://github.com/shadps4-emu/shadPS4/pull/5869
+- 新規: **shadps4-emu/shadPS4**（Commit d4d90f3）shader_recompiler: Clear unused bits of SharedMemory::Flags (#5869) — https://github.com/shadps4-emu/shadPS4/commit/d4d90f3e2d2ae4fe396c881f36c6590278020256
+- 新規: **shadps4-emu/shadPS4**（PR #5794）VSH — https://github.com/shadps4-emu/shadPS4/pull/5794
+- 新規: **shadps4-emu/shadPS4**（PR #5844）ime: Keep the keyboard separate from the controller — https://github.com/shadps4-emu/shadPS4/pull/5844
+- 新規: **shadps4-emu/shadPS4**（PR #5864）usbstorage: Mount requested USB directories dynamically — https://github.com/shadps4-emu/shadPS4/pull/5864
+- 新規: **shadps4-emu/shadPS4**（PR #5854）vulkan: Fix compute shaders and storage images on Intel Mesa — https://github.com/shadps4-emu/shadPS4/pull/5854
+- 新規: **shadps4-emu/shadPS4**（Commit b13605d）usbstorage: Mount requested USB directories dynamically (#5864) — https://github.com/shadps4-emu/shadPS4/commit/b13605d6b16d4619f58b71b8ec3c042f14cd64a7
+- 新規: **shadps4-emu/shadPS4**（PR #5881）fix 7.1 channel-order — https://github.com/shadps4-emu/shadPS4/pull/5881
 
 ## ログ（取得エラー）
 
