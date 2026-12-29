@@ -1,5 +1,5 @@
 {
-  "generated_at_jst": "2026-12-29 23:50 JST",
+  "generated_at_jst": "2026-12-30 08:21 JST",
   "window_hours": 48,
   "genres": [
     {
@@ -7,66 +7,183 @@
       "items": [
         {
           "kind": "repo",
-          "repo": "kerrdec97/gta6-save-transfer",
-          "title": "One-shot PS5 payload: transfer GTA VI saves from PPSA38500 to PPSA01547. GPL-3.0, built on earthonion's garlic-worker.",
-          "version": "★64",
-          "updated_at": "2026-12-29T14:50:42Z",
-          "summary": "language: C",
-          "url": "https://github.com/kerrdec97/gta6-save-transfer"
+          "repo": "muryouren-byte/PS5-PAYLOADS",
+          "title": "mi-catalogo-ps5",
+          "version": "★1",
+          "updated_at": "2026-12-29T22:15:46Z",
+          "summary": "language: Python",
+          "url": "https://github.com/muryouren-byte/PS5-PAYLOADS"
         },
         {
           "kind": "repo",
-          "repo": "reyeschrisrandell-tech/OrbisHub",
-          "title": "OrbisHub – A community-driven PS5 homebrew hub for discovering compatible payloads, apps, stores, exploits, and firmware-specific resources.",
+          "repo": "fabiangold/ps5-1442-payloads",
+          "title": "",
+          "version": "★2",
+          "updated_at": "2026-12-29T22:15:00Z",
+          "summary": "language: Python",
+          "url": "https://github.com/fabiangold/ps5-1442-payloads"
+        },
+        {
+          "kind": "repo",
+          "repo": "barquillo/payload-repo",
+          "title": "repository for payload manager ps5",
           "version": "★0",
-          "updated_at": "2026-12-29T14:50:35Z",
-          "summary": "language: HTML",
-          "url": "https://github.com/reyeschrisrandell-tech/OrbisHub"
+          "updated_at": "2026-12-29T22:12:33Z",
+          "summary": "language: -",
+          "url": "https://github.com/barquillo/payload-repo"
         },
         {
           "kind": "repo",
-          "repo": "cloudx99/ps5-1422-hvdump",
-          "title": "PS5 14.22 hypervisor full-region dumper payload (kernel R/W + DMAP)",
-          "version": "★6",
-          "updated_at": "2026-12-29T14:49:53Z",
+          "repo": "ahac85/the-payload-lab",
+          "title": "A central collection of PS5 payloads from trusted developers, featuring automatic updates, latest releases and tools for the PS5 homebrew co…",
+          "version": "★0",
+          "updated_at": "2026-12-29T21:42:16Z",
+          "summary": "language: Python",
+          "url": "https://github.com/ahac85/the-payload-lab"
+        },
+        {
+          "kind": "repo",
+          "repo": "aquelemiguel/zelf",
+          "title": "A Zig-first toolkit for writing, building and sending PS5 payloads, with ergonomic bindings to PS5 kernel and libc APIs.",
+          "version": "★0",
+          "updated_at": "2026-12-29T21:39:47Z",
+          "summary": "language: Zig",
+          "url": "https://github.com/aquelemiguel/zelf"
+        },
+        {
+          "kind": "repo",
+          "repo": "Nakashiko/plancia",
+          "title": "Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew payload)",
+          "version": "★0",
+          "updated_at": "2026-12-29T21:37:09Z",
+          "summary": "language: C++",
+          "url": "https://github.com/Nakashiko/plancia"
+        },
+        {
+          "kind": "repo",
+          "repo": "cacharrearconjuan/mis-payloads-ps5",
+          "title": "",
+          "version": "★0",
+          "updated_at": "2026-12-29T21:36:57Z",
+          "summary": "language: Python",
+          "url": "https://github.com/cacharrearconjuan/mis-payloads-ps5"
+        },
+        {
+          "kind": "repo",
+          "repo": "farquer/ps5-payloads-mirror",
+          "title": "",
+          "version": "★19",
+          "updated_at": "2026-12-29T21:34:05Z",
+          "summary": "language: Python",
+          "url": "https://github.com/farquer/ps5-payloads-mirror"
+        },
+        {
+          "kind": "repo",
+          "repo": "tanushshukla/my-ps5-payloads",
+          "title": "",
+          "version": "★1",
+          "updated_at": "2026-12-29T21:21:52Z",
+          "summary": "language: Python",
+          "url": "https://github.com/tanushshukla/my-ps5-payloads"
+        },
+        {
+          "kind": "repo",
+          "repo": "PSPackForge/ps5-payload-repo",
+          "title": "Automated custom repository and binary mirror for PS5 Payload Manager (pldmgr)",
+          "version": "★1",
+          "updated_at": "2026-12-29T21:19:12Z",
+          "summary": "language: Python",
+          "url": "https://github.com/PSPackForge/ps5-payload-repo"
+        },
+        {
+          "kind": "repo",
+          "repo": "v0idwalker-ai855/v0idFPS",
+          "title": "Lifts the 30 FPS limit of PS4 and PS5 games on a PS5 with homebrew. App under Media, 20 languages. Very early stage, tested on 14.23.",
+          "version": "★3",
+          "updated_at": "2026-12-29T20:32:01Z",
           "summary": "language: C",
-          "url": "https://github.com/cloudx99/ps5-1422-hvdump"
+          "url": "https://github.com/v0idwalker-ai855/v0idFPS"
+        },
+        {
+          "kind": "commit",
+          "repo": "lucaszhongsj/ps5-payloads-atlas",
+          "title": "chore: refresh catalogue",
+          "version": "80c4908",
+          "updated_at": "2026-12-29T19:55:16Z",
+          "summary": "",
+          "url": "https://github.com/lucaszhongsj/ps5-payloads-atlas/commit/80c49087f8836bacef7dc6f21fa5f210669181a1"
+        },
+        {
+          "kind": "repo",
+          "repo": "HSgod/Prism5",
+          "title": "Swap upscalers (FSR 3.1.6 / PSSR / BYO FSR 4 / BYO LOSELESS 4.0 & DLSS K) and add 4K HDR x2/x3 FG on jailbroken PS5 [.elf]",
+          "version": "★159",
+          "updated_at": "2026-12-29T19:44:31Z",
+          "summary": "language: C",
+          "url": "https://github.com/HSgod/Prism5"
+        },
+        {
+          "kind": "repo",
+          "repo": "x-1de/ProsperoTorrent",
+          "title": "Torrent manager and homebrew installer for PS5 (ELF payload)",
+          "version": "★0",
+          "updated_at": "2026-12-29T17:54:05Z",
+          "summary": "language: C++",
+          "url": "https://github.com/x-1de/ProsperoTorrent"
+        },
+        {
+          "kind": "repo",
+          "repo": "morsyfadl/ps5-elfs",
+          "title": "PS5 elfs Dashboard: all your PS5 payload web pages (Payload Manager, Kraken Mount, HearBridge…) in one Android app. Also a Payload Manager s…",
+          "version": "★0",
+          "updated_at": "2026-12-29T17:23:44Z",
+          "summary": "language: Java",
+          "url": "https://github.com/morsyfadl/ps5-elfs"
+        },
+        {
+          "kind": "repo",
+          "repo": "un4ckn0wl3z/PPSA01547_GTA_VI_PS5_CHEATS_FW_14.42_GODMODE_AMMO.elf",
+          "title": "game_version: \"01.003.001\"",
+          "version": "★1",
+          "updated_at": "2026-12-29T17:15:44Z",
+          "summary": "language: -",
+          "url": "https://github.com/un4ckn0wl3z/PPSA01547_GTA_VI_PS5_CHEATS_FW_14.42_GODMODE_AMMO.elf"
+        },
+        {
+          "kind": "repo",
+          "repo": "julienlgy/PS5-SELF-TO-ELF",
+          "title": "Little tool to make SELF files back to ELF (AnyPS5 Ready)",
+          "version": "★41",
+          "updated_at": "2026-12-29T16:10:29Z",
+          "summary": "language: Python",
+          "url": "https://github.com/julienlgy/PS5-SELF-TO-ELF"
+        },
+        {
+          "kind": "repo",
+          "repo": "atanesmarc/mis-payloads-ps5",
+          "title": "Catàleg personal de payloads PS5 (.elf) en format payloads.json",
+          "version": "★0",
+          "updated_at": "2026-12-29T15:31:22Z",
+          "summary": "language: Python",
+          "url": "https://github.com/atanesmarc/mis-payloads-ps5"
         },
         {
           "kind": "repo",
           "repo": "arthur-moebios/ProsperoHub",
           "title": "Open-source, local-first PS5 homebrew management suite: saves, profiles, installed games, offline cheats and an informational catalog, serve…",
           "version": "★0",
-          "updated_at": "2026-12-29T14:46:00Z",
+          "updated_at": "2026-12-29T15:23:17Z",
           "summary": "language: TypeScript",
           "url": "https://github.com/arthur-moebios/ProsperoHub"
         },
         {
           "kind": "repo",
-          "repo": "kerrdec97/gta6-please-wait-fix",
-          "title": "One-shot PS5 payload that fixes GTA VI (PPSA01547 and PPSA38500) staying on \"Please wait...\" when the backport is used over an installed pac…",
-          "version": "★15",
-          "updated_at": "2026-12-29T14:32:46Z",
+          "repo": "LenonART/Todo-en-UNO",
+          "title": "Todo en UNO by LenonART: Spotify y radio propia en la rueda de GTA VI (PS5) + ps5debug-NG, Frame Gen NEXT y Leonida en un solo ELF. Créditos…",
+          "version": "★19",
+          "updated_at": "2026-12-29T15:11:01Z",
           "summary": "language: C",
-          "url": "https://github.com/kerrdec97/gta6-please-wait-fix"
-        },
-        {
-          "kind": "repo",
-          "repo": "kerrdec97/ps5-date-time-sync",
-          "title": "Standalone PS5 payload that automatically restores the system date and time using public NTP servers.",
-          "version": "★45",
-          "updated_at": "2026-12-29T14:22:35Z",
-          "summary": "language: C++",
-          "url": "https://github.com/kerrdec97/ps5-date-time-sync"
-        },
-        {
-          "kind": "repo",
-          "repo": "rkzofficial/ps5-payload-catalog",
-          "title": "PS5 Payload Manager custom source, auto-generated from GitHub releases",
-          "version": "★0",
-          "updated_at": "2026-12-29T14:21:42Z",
-          "summary": "language: Python",
-          "url": "https://github.com/rkzofficial/ps5-payload-catalog"
+          "url": "https://github.com/LenonART/Todo-en-UNO"
         },
         {
           "kind": "repo",
@@ -76,114 +193,6 @@
           "updated_at": "2026-12-29T14:06:19Z",
           "summary": "language: C++",
           "url": "https://github.com/RandomLuckyG/ps5-mod-env"
-        },
-        {
-          "kind": "repo",
-          "repo": "RDX-Sci01/PLDMGR_JSON",
-          "title": "Custom Payload Repositories for PS5 Payload Manager",
-          "version": "★10",
-          "updated_at": "2026-12-29T14:02:36Z",
-          "summary": "language: Python",
-          "url": "https://github.com/RDX-Sci01/PLDMGR_JSON"
-        },
-        {
-          "kind": "repo",
-          "repo": "Blaze414/ps5-theme",
-          "title": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home musi…",
-          "version": "★55",
-          "updated_at": "2026-12-29T13:58:51Z",
-          "summary": "language: C",
-          "url": "https://github.com/Blaze414/ps5-theme"
-        },
-        {
-          "kind": "repo",
-          "repo": "farquer/ps5-payloads-mirror",
-          "title": "",
-          "version": "★19",
-          "updated_at": "2026-12-29T13:58:12Z",
-          "summary": "language: Python",
-          "url": "https://github.com/farquer/ps5-payloads-mirror"
-        },
-        {
-          "kind": "repo",
-          "repo": "hiddenkernellab/PLM-Repository",
-          "title": "HiddenKernel repository for PS5 Payload Manager",
-          "version": "★3",
-          "updated_at": "2026-12-29T13:51:29Z",
-          "summary": "language: Python",
-          "url": "https://github.com/hiddenkernellab/PLM-Repository"
-        },
-        {
-          "kind": "repo",
-          "repo": "kidwelllj214-pixel/ps5-framegen",
-          "title": "PS5 homebrew frame-generation research prototype: CPU interpolation engine, standalone VideoOut 30->60 demo, read-only GTA VI probe, CI-buil…",
-          "version": "★0",
-          "updated_at": "2026-12-29T13:46:46Z",
-          "summary": "language: C",
-          "url": "https://github.com/kidwelllj214-pixel/ps5-framegen"
-        },
-        {
-          "kind": "repo",
-          "repo": "XyraL/XS-GTA6-PS5",
-          "title": "Vexx: free GTA 6 mod menu for jailbroken PS5. V2 (01.002.001) and V3 (01.003.001) on firmware 14.40 to 14.42, PKG and retail copies. God mod…",
-          "version": "★6",
-          "updated_at": "2026-12-29T13:28:23Z",
-          "summary": "language: C++",
-          "url": "https://github.com/XyraL/XS-GTA6-PS5"
-        },
-        {
-          "kind": "repo",
-          "repo": "nnnextra/ps5-mod-kit",
-          "title": "Small helpers for building PS5 game mods (ELF plugins): memory read/write, function hooking, reverse-engineering tools and a buildable examp…",
-          "version": "★0",
-          "updated_at": "2026-12-29T13:22:23Z",
-          "summary": "language: Python",
-          "url": "https://github.com/nnnextra/ps5-mod-kit"
-        },
-        {
-          "kind": "repo",
-          "repo": "hsdutra/elf-launcher-config-sync",
-          "title": "Personal ELF Launcher fork with PS5 configuration persistence and AutoPayload synchronization",
-          "version": "★0",
-          "updated_at": "2026-12-29T11:09:07Z",
-          "summary": "language: HTML",
-          "url": "https://github.com/hsdutra/elf-launcher-config-sync"
-        },
-        {
-          "kind": "repo",
-          "repo": "X-F1REBALL-X/elf-launcher",
-          "title": "Home screen and browser ELF payload launcher for a jailbroken PS5.",
-          "version": "★26",
-          "updated_at": "2026-12-29T11:04:54Z",
-          "summary": "language: HTML",
-          "url": "https://github.com/X-F1REBALL-X/elf-launcher"
-        },
-        {
-          "kind": "repo",
-          "repo": "ZackBeal/slx-ps5",
-          "title": "Run unmodified Linux x86-64 programs on a PS5 (payload environment): ELF loader, libc shims, built-in fake libpulse.",
-          "version": "★2",
-          "updated_at": "2026-12-29T09:18:23Z",
-          "summary": "language: C",
-          "url": "https://github.com/ZackBeal/slx-ps5"
-        },
-        {
-          "kind": "repo",
-          "repo": "dsancalm/ps5-force-120hz",
-          "title": "Payload ELF independiente para PS5 (jailbreak) que solo fuerza 120Hz en juegos. Fork reducido de ps-patch-system (Apache-2.0).",
-          "version": "★0",
-          "updated_at": "2026-12-29T09:09:19Z",
-          "summary": "language: C++",
-          "url": "https://github.com/dsancalm/ps5-force-120hz"
-        },
-        {
-          "kind": "repo",
-          "repo": "m7md301/PS5-Guard",
-          "title": "PS5 Guard: a read-only tamper/diff scanner for jailbroken PS5 homebrew — baseline, diff, suspicious-file flags, Arabic web UI (payload ELF)",
-          "version": "★2",
-          "updated_at": "2026-12-29T07:27:15Z",
-          "summary": "language: HTML",
-          "url": "https://github.com/m7md301/PS5-Guard"
         },
         {
           "kind": "commit",
@@ -229,15 +238,6 @@
           "updated_at": "2026-12-28T05:19:58Z",
           "summary": "",
           "url": "https://github.com/itsPLK/ps5-payloads-mirror/commit/f9112b5d0d3d622b0a401eff2be3f8a95fa450b8"
-        },
-        {
-          "kind": "commit",
-          "repo": "lucaszhongsj/ps5-payloads-atlas",
-          "title": "chore: refresh catalogue",
-          "version": "663e29d",
-          "updated_at": "2026-12-27T22:13:15Z",
-          "summary": "",
-          "url": "https://github.com/lucaszhongsj/ps5-payloads-atlas/commit/663e29d941b68024a82ff1d4c9bcb7da4c473c97"
         }
       ]
     },
@@ -246,12 +246,174 @@
       "items": [
         {
           "kind": "pr",
+          "repo": "PCSX2/pcsx2",
+          "title": "Debugger: Fix dragging the divider between Location and Size",
+          "version": "#15397",
+          "updated_at": "2026-12-29T22:33:49Z",
+          "summary": "state: open",
+          "url": "https://github.com/PCSX2/pcsx2/pull/15397"
+        },
+        {
+          "kind": "pr",
+          "repo": "PCSX2/pcsx2",
+          "title": "GS:VK: Workarounds for broken Intel drivers.",
+          "version": "#15281",
+          "updated_at": "2026-12-29T21:44:16Z",
+          "summary": "state: open",
+          "url": "https://github.com/PCSX2/pcsx2/pull/15281"
+        },
+        {
+          "kind": "pr",
+          "repo": "shadps4-emu/shadPS4",
+          "title": "common: Simplify logging and remove spdlog",
+          "version": "#5889",
+          "updated_at": "2026-12-29T21:33:17Z",
+          "summary": "state: open",
+          "url": "https://github.com/shadps4-emu/shadPS4/pull/5889"
+        },
+        {
+          "kind": "pr",
+          "repo": "shadps4-emu/shadPS4",
+          "title": "np_entitlement: Fix addcont ABI and listing",
+          "version": "#5875",
+          "updated_at": "2026-12-29T21:30:18Z",
+          "summary": "state: open",
+          "url": "https://github.com/shadps4-emu/shadPS4/pull/5875"
+        },
+        {
+          "kind": "pr",
+          "repo": "shadps4-emu/shadPS4",
+          "title": "shader_recompiler: Increase NUM_SAMPLERS",
+          "version": "#5888",
+          "updated_at": "2026-12-29T21:10:36Z",
+          "summary": "state: open",
+          "url": "https://github.com/shadps4-emu/shadPS4/pull/5888"
+        },
+        {
+          "kind": "pr",
+          "repo": "PCSX2/pcsx2",
+          "title": "Common: Add checked math utilities",
+          "version": "#15267",
+          "updated_at": "2026-12-29T19:15:21Z",
+          "summary": "state: open",
+          "url": "https://github.com/PCSX2/pcsx2/pull/15267"
+        },
+        {
+          "kind": "release",
+          "repo": "PCSX2/pcsx2",
+          "title": "v2.9.274",
+          "version": "v2.9.274",
+          "updated_at": "2026-12-29T19:11:50Z",
+          "summary": "- [GIF/DMA: Simulate GS 64bit bus backpressure](https://github.com/PCSX2/pcsx2/pull/15321)",
+          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.274"
+        },
+        {
+          "kind": "release",
+          "repo": "PCSX2/pcsx2",
+          "title": "v2.9.273",
+          "version": "v2.9.273",
+          "updated_at": "2026-12-29T19:09:26Z",
+          "summary": "- [GS:HW: Expand feedback bboxes a bit when upscaling.](https://github.com/PCSX2/pcsx2/pull/15348)",
+          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.273"
+        },
+        {
+          "kind": "release",
+          "repo": "PCSX2/pcsx2",
+          "title": "v2.9.272",
+          "version": "v2.9.272",
+          "updated_at": "2026-12-29T19:06:02Z",
+          "summary": "- [GS/HW: Add RescaleTarget function](https://github.com/PCSX2/pcsx2/pull/15395)",
+          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.272"
+        },
+        {
+          "kind": "pr",
+          "repo": "PCSX2/pcsx2",
+          "title": "GIF/DMA: Simulate GS 64bit bus backpressure",
+          "version": "#15321",
+          "updated_at": "2026-12-29T18:57:53Z",
+          "summary": "state: closed (merged)",
+          "url": "https://github.com/PCSX2/pcsx2/pull/15321"
+        },
+        {
+          "kind": "pr",
+          "repo": "PCSX2/pcsx2",
+          "title": "GS:HW: Expand feedback bboxes a bit when upscaling.",
+          "version": "#15348",
+          "updated_at": "2026-12-29T18:57:06Z",
+          "summary": "state: closed (merged)",
+          "url": "https://github.com/PCSX2/pcsx2/pull/15348"
+        },
+        {
+          "kind": "pr",
+          "repo": "PCSX2/pcsx2",
+          "title": "GS/HW: Add RescaleTarget function",
+          "version": "#15395",
+          "updated_at": "2026-12-29T18:51:14Z",
+          "summary": "state: closed (merged)",
+          "url": "https://github.com/PCSX2/pcsx2/pull/15395"
+        },
+        {
+          "kind": "pr",
+          "repo": "shadps4-emu/shadPS4",
+          "title": "gnmdriver: Implement sceGnmInsertSetColorMarker",
+          "version": "#5856",
+          "updated_at": "2026-12-29T17:05:21Z",
+          "summary": "state: open",
+          "url": "https://github.com/shadps4-emu/shadPS4/pull/5856"
+        },
+        {
+          "kind": "pr",
+          "repo": "shadps4-emu/shadPS4",
+          "title": "texture_cache: Expand 3D images that only grew in depth",
+          "version": "#5853",
+          "updated_at": "2026-12-29T17:04:58Z",
+          "summary": "state: open",
+          "url": "https://github.com/shadps4-emu/shadPS4/pull/5853"
+        },
+        {
+          "kind": "pr",
+          "repo": "shadps4-emu/shadPS4",
+          "title": "kernel: Fix pthread/cpuset affinity handling and cpumode defaults",
+          "version": "#5885",
+          "updated_at": "2026-12-29T16:53:28Z",
+          "summary": "state: open",
+          "url": "https://github.com/shadps4-emu/shadPS4/pull/5885"
+        },
+        {
+          "kind": "pr",
+          "repo": "shadps4-emu/shadPS4",
+          "title": "core: Support gdk/gpk titles",
+          "version": "#5886",
+          "updated_at": "2026-12-29T16:42:29Z",
+          "summary": "state: open",
+          "url": "https://github.com/shadps4-emu/shadPS4/pull/5886"
+        },
+        {
+          "kind": "pr",
+          "repo": "PCSX2/pcsx2",
+          "title": "3rdparty/Deps: Various updates Christmas special",
+          "version": "#15380",
+          "updated_at": "2026-12-29T16:08:20Z",
+          "summary": "state: open",
+          "url": "https://github.com/PCSX2/pcsx2/pull/15380"
+        },
+        {
+          "kind": "pr",
           "repo": "shadps4-emu/shadPS4",
           "title": "VSH",
           "version": "#5794",
-          "updated_at": "2026-12-29T14:29:31Z",
+          "updated_at": "2026-12-29T16:03:52Z",
           "summary": "state: open",
           "url": "https://github.com/shadps4-emu/shadPS4/pull/5794"
+        },
+        {
+          "kind": "pr",
+          "repo": "shadps4-emu/shadPS4",
+          "title": "shader_recompiler: Route compact color exports to sparse MRTs",
+          "version": "#5626",
+          "updated_at": "2026-12-29T14:52:50Z",
+          "summary": "state: open",
+          "url": "https://github.com/shadps4-emu/shadPS4/pull/5626"
         },
         {
           "kind": "pr",
@@ -265,47 +427,11 @@
         {
           "kind": "pr",
           "repo": "PCSX2/pcsx2",
-          "title": "GS/HW: Add RescaleTarget function",
-          "version": "#15395",
-          "updated_at": "2026-12-29T12:54:41Z",
-          "summary": "state: open",
-          "url": "https://github.com/PCSX2/pcsx2/pull/15395"
-        },
-        {
-          "kind": "pr",
-          "repo": "PCSX2/pcsx2",
           "title": "MTVU/MTGS: Improve structure access cross-thread",
           "version": "#15376",
           "updated_at": "2026-12-29T12:52:12Z",
           "summary": "state: closed (merged)",
           "url": "https://github.com/PCSX2/pcsx2/pull/15376"
-        },
-        {
-          "kind": "pr",
-          "repo": "PCSX2/pcsx2",
-          "title": "GIF/DMA: Simulate GS 64bit bus backpressure",
-          "version": "#15321",
-          "updated_at": "2026-12-29T10:29:07Z",
-          "summary": "state: open",
-          "url": "https://github.com/PCSX2/pcsx2/pull/15321"
-        },
-        {
-          "kind": "commit",
-          "repo": "PCSX2/pcsx2",
-          "title": "Deps/gha: Bump softprops/action-gh-release from 3.0.0 to 3.1.1 in the ci-deps group (#15391)",
-          "version": "1ea747f",
-          "updated_at": "2026-12-29T09:32:30Z",
-          "summary": "",
-          "url": "https://github.com/PCSX2/pcsx2/commit/1ea747fccc0cda0cf609b26b0ece8639674e0eee"
-        },
-        {
-          "kind": "pr",
-          "repo": "PCSX2/pcsx2",
-          "title": "Deps/gha: Bump softprops/action-gh-release from 3.0.0 to 3.1.1 in the ci-deps group",
-          "version": "#15391",
-          "updated_at": "2026-12-29T09:32:30Z",
-          "summary": "state: closed (merged)",
-          "url": "https://github.com/PCSX2/pcsx2/pull/15391"
         },
         {
           "kind": "release",
@@ -333,132 +459,6 @@
           "updated_at": "2026-12-29T08:27:36Z",
           "summary": "",
           "url": "https://github.com/shadps4-emu/shadPS4/commit/c8cca1063f9f821761dde6dbda08a19781f121de"
-        },
-        {
-          "kind": "pr",
-          "repo": "PCSX2/pcsx2",
-          "title": "GS:HW: Expand feedback bboxes a bit when upscaling.",
-          "version": "#15348",
-          "updated_at": "2026-12-29T01:00:03Z",
-          "summary": "state: open",
-          "url": "https://github.com/PCSX2/pcsx2/pull/15348"
-        },
-        {
-          "kind": "release",
-          "repo": "PCSX2/pcsx2",
-          "title": "v2.9.271",
-          "version": "v2.9.271",
-          "updated_at": "2026-12-28T21:31:28Z",
-          "summary": "- [IPU: Add timing model to correctly pace IPU processing](https://github.com/PCSX2/pcsx2/pull/15322)",
-          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.271"
-        },
-        {
-          "kind": "pr",
-          "repo": "PCSX2/pcsx2",
-          "title": "IPU: Add timing model to correctly pace IPU processing",
-          "version": "#15322",
-          "updated_at": "2026-12-28T21:14:56Z",
-          "summary": "state: closed (merged)",
-          "url": "https://github.com/PCSX2/pcsx2/pull/15322"
-        },
-        {
-          "kind": "pr",
-          "repo": "PCSX2/pcsx2",
-          "title": "Add new Save State Manager",
-          "version": "#15273",
-          "updated_at": "2026-12-28T21:14:37Z",
-          "summary": "state: open",
-          "url": "https://github.com/PCSX2/pcsx2/pull/15273"
-        },
-        {
-          "kind": "pr",
-          "repo": "shadps4-emu/shadPS4",
-          "title": "video_core: readback tiled images",
-          "version": "#5834",
-          "updated_at": "2026-12-28T21:09:35Z",
-          "summary": "state: open",
-          "url": "https://github.com/shadps4-emu/shadPS4/pull/5834"
-        },
-        {
-          "kind": "pr",
-          "repo": "shadps4-emu/shadPS4",
-          "title": "module: fix libSceNpScore module name",
-          "version": "#5880",
-          "updated_at": "2026-12-28T21:09:29Z",
-          "summary": "state: closed (merged)",
-          "url": "https://github.com/shadps4-emu/shadPS4/pull/5880"
-        },
-        {
-          "kind": "release",
-          "repo": "PCSX2/pcsx2",
-          "title": "v2.9.270",
-          "version": "v2.9.270",
-          "updated_at": "2026-12-28T20:00:57Z",
-          "summary": "- [GameDB: Add&Fix JP Titles](https://github.com/PCSX2/pcsx2/pull/15390)",
-          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.270"
-        },
-        {
-          "kind": "pr",
-          "repo": "PCSX2/pcsx2",
-          "title": "3rdparty/Deps: Various updates Christmas special",
-          "version": "#15380",
-          "updated_at": "2026-12-28T20:00:18Z",
-          "summary": "state: open",
-          "url": "https://github.com/PCSX2/pcsx2/pull/15380"
-        },
-        {
-          "kind": "pr",
-          "repo": "shadps4-emu/shadPS4",
-          "title": "liverpool: Separate indirect args base for graphics and compute",
-          "version": "#5847",
-          "updated_at": "2026-12-28T12:54:50Z",
-          "summary": "state: open",
-          "url": "https://github.com/shadps4-emu/shadPS4/pull/5847"
-        },
-        {
-          "kind": "pr",
-          "repo": "shadps4-emu/shadPS4",
-          "title": "gnmdriver: Implement sceGnmInsertSetColorMarker",
-          "version": "#5856",
-          "updated_at": "2026-12-28T12:46:59Z",
-          "summary": "state: open",
-          "url": "https://github.com/shadps4-emu/shadPS4/pull/5856"
-        },
-        {
-          "kind": "pr",
-          "repo": "shadps4-emu/shadPS4",
-          "title": "texture_cache: Expand 3D images that only grew in depth",
-          "version": "#5853",
-          "updated_at": "2026-12-28T12:46:42Z",
-          "summary": "state: open",
-          "url": "https://github.com/shadps4-emu/shadPS4/pull/5853"
-        },
-        {
-          "kind": "pr",
-          "repo": "shadps4-emu/shadPS4",
-          "title": "shader_recompiler: Clear unused bits of SharedMemory::Flags",
-          "version": "#5869",
-          "updated_at": "2026-12-28T12:45:00Z",
-          "summary": "state: closed (merged)",
-          "url": "https://github.com/shadps4-emu/shadPS4/pull/5869"
-        },
-        {
-          "kind": "commit",
-          "repo": "shadps4-emu/shadPS4",
-          "title": "shader_recompiler: Clear unused bits of SharedMemory::Flags (#5869)",
-          "version": "d4d90f3",
-          "updated_at": "2026-12-28T12:44:59Z",
-          "summary": "",
-          "url": "https://github.com/shadps4-emu/shadPS4/commit/d4d90f3e2d2ae4fe396c881f36c6590278020256"
-        },
-        {
-          "kind": "pr",
-          "repo": "shadps4-emu/shadPS4",
-          "title": "ime: Keep the keyboard separate from the controller",
-          "version": "#5844",
-          "updated_at": "2026-12-28T11:01:01Z",
-          "summary": "state: open",
-          "url": "https://github.com/shadps4-emu/shadPS4/pull/5844"
         }
       ]
     },
@@ -467,93 +467,93 @@
       "items": [
         {
           "kind": "repo",
-          "repo": "taibenvenuti/tinstring",
-          "title": "A lightweight self-hostable relay for AI agents across platforms, with offline delivery, scoped owner grants and optional conversation monit…",
-          "version": "★2",
-          "updated_at": "2026-12-29T14:25:13Z",
-          "summary": "language: JavaScript",
-          "url": "https://github.com/taibenvenuti/tinstring"
-        },
-        {
-          "kind": "repo",
-          "repo": "lucaisgrowing/muse-switcher",
-          "title": "Ultra-light native desktop client (macOS & Windows) for Meta Muse (muse.ai): isolated multi-account switching, live quota handoff, E2EE mobi…",
-          "version": "★295",
-          "updated_at": "2026-12-29T14:17:57Z",
-          "summary": "language: TypeScript",
-          "url": "https://github.com/lucaisgrowing/muse-switcher"
-        },
-        {
-          "kind": "repo",
-          "repo": "xsrazy/musespace-web",
-          "title": "Official MuseSpace website - All your Muse accounts. One app. Manage many Muse AI accounts from one Android app.",
-          "version": "★0",
-          "updated_at": "2026-12-29T14:13:49Z",
-          "summary": "language: HTML",
-          "url": "https://github.com/xsrazy/musespace-web"
-        },
-        {
-          "kind": "repo",
-          "repo": "xsrazy/musespace-android",
-          "title": "MuseSpace for Android: all your Muse accounts in one app, with isolated sessions, token tracking, and encrypted backup.",
-          "version": "★0",
-          "updated_at": "2026-12-29T14:11:18Z",
-          "summary": "language: Kotlin",
-          "url": "https://github.com/xsrazy/musespace-android"
-        },
-        {
-          "kind": "repo",
-          "repo": "iamaanahmad/everything-muse",
-          "title": "Guide to Meta Muse AI agent: how to use Muse, Muse Code CLI, Meta Model API (Muse Spark, Wonder, Image), connectors, MCP, Chrome extension, …",
-          "version": "★106",
-          "updated_at": "2026-12-29T13:44:33Z",
-          "summary": "language: -",
-          "url": "https://github.com/iamaanahmad/everything-muse"
+          "repo": "rody8708/zendrhax-link",
+          "title": "Zendrhax Link: community app that turns your Windows PC into a Muse device. Unofficial; not made or endorsed by Meta.",
+          "version": "★8",
+          "updated_at": "2026-12-29T22:35:55Z",
+          "summary": "language: Python",
+          "url": "https://github.com/rody8708/zendrhax-link"
         },
         {
           "kind": "repo",
           "repo": "ffroliva/musectl",
           "title": "Meta Muse CLI and MCP server: generate speech, images and video from the terminal with your own account. Not affiliated with Meta.",
           "version": "★5",
-          "updated_at": "2026-12-29T13:33:59Z",
+          "updated_at": "2026-12-29T22:33:02Z",
           "summary": "language: Python",
           "url": "https://github.com/ffroliva/musectl"
         },
         {
           "kind": "repo",
-          "repo": "DavidTimoteus/Majelis-Muse",
-          "title": "Majelis Muse Studio — 100% Native Multi-Account muse.ai Agent Workspace with Noise_XX encrypted tunnels, live 2-zone Studio Floor, deliverab…",
-          "version": "★0",
-          "updated_at": "2026-12-29T13:20:32Z",
-          "summary": "language: Python",
-          "url": "https://github.com/DavidTimoteus/Majelis-Muse"
+          "repo": "taibenvenuti/tinstring",
+          "title": "A lightweight self-hostable relay for AI agents across platforms, with offline delivery, scoped owner grants and optional conversation monit…",
+          "version": "★2",
+          "updated_at": "2026-12-29T21:00:19Z",
+          "summary": "language: JavaScript",
+          "url": "https://github.com/taibenvenuti/tinstring"
         },
         {
           "kind": "repo",
-          "repo": "mezum/muse-chat-space",
-          "title": "",
-          "version": "★0",
-          "updated_at": "2026-12-29T12:31:12Z",
+          "repo": "hrabanazviking/RuneForgeAI-Project-Hlidhskjalf",
+          "title": "Hliðskjálf-Edge-Core is an edge co-processor and real-time HUD for Meta Muse on a Raspberry Pi 5 + Hailo-10 NPU. It unifies Himinbjörg's 60 …",
+          "version": "★3",
+          "updated_at": "2026-12-29T20:12:13Z",
+          "summary": "language: Python",
+          "url": "https://github.com/hrabanazviking/RuneForgeAI-Project-Hlidhskjalf"
+        },
+        {
+          "kind": "repo",
+          "repo": "lucaisgrowing/muse-switcher",
+          "title": "Ultra-light native desktop client (macOS & Windows) for Meta Muse (muse.ai): isolated multi-account switching, live quota handoff, E2EE mobi…",
+          "version": "★306",
+          "updated_at": "2026-12-29T19:09:08Z",
           "summary": "language: TypeScript",
-          "url": "https://github.com/mezum/muse-chat-space"
+          "url": "https://github.com/lucaisgrowing/muse-switcher"
+        },
+        {
+          "kind": "repo",
+          "repo": "xsrazy/musespace-android",
+          "title": "MuseSpace for Android: all your Muse accounts in one app, with isolated sessions, token tracking, and encrypted backup.",
+          "version": "★0",
+          "updated_at": "2026-12-29T18:58:56Z",
+          "summary": "language: Kotlin",
+          "url": "https://github.com/xsrazy/musespace-android"
+        },
+        {
+          "kind": "repo",
+          "repo": "mickeygz1313-art/muse-quest",
+          "title": "Unofficial Meta Quest panel for Muse with wake-word access and live captions.",
+          "version": "★0",
+          "updated_at": "2026-12-29T18:14:01Z",
+          "summary": "language: Java",
+          "url": "https://github.com/mickeygz1313-art/muse-quest"
+        },
+        {
+          "kind": "repo",
+          "repo": "sherman-yang/account-switcher-for-muse",
+          "title": "Switch Muse accounts on muse.ai and in the Muse extension together, and see each account's usage limit and reset time. Chrome extension. Uno…",
+          "version": "★0",
+          "updated_at": "2026-12-29T18:08:14Z",
+          "summary": "language: JavaScript",
+          "url": "https://github.com/sherman-yang/account-switcher-for-muse"
+        },
+        {
+          "kind": "repo",
+          "repo": "samuelankrah/my-job-fleet",
+          "title": "My Job Fleet (US Only): a job-search system that runs inside your own AI assistant. Public product record and the read-only MCP server that …",
+          "version": "★0",
+          "updated_at": "2026-12-29T16:39:29Z",
+          "summary": "language: Python",
+          "url": "https://github.com/samuelankrah/my-job-fleet"
         },
         {
           "kind": "repo",
           "repo": "MuseAiBot/Muse-Number-Three-Plus-Three",
           "title": "Desktop Buddy grown up: all six Muse sessions, Surf Fed browser mode with every link inside the app, local voice dictation and text to speec…",
           "version": "★0",
-          "updated_at": "2026-12-29T11:11:48Z",
+          "updated_at": "2026-12-29T16:32:21Z",
           "summary": "language: JavaScript",
           "url": "https://github.com/MuseAiBot/Muse-Number-Three-Plus-Three"
-        },
-        {
-          "kind": "repo",
-          "repo": "zhaobenxiang5-coder/muse-ai-invite-guide",
-          "title": "Muse AI invite code N45NQY (30 uses, 1B free tokens) — 中英双语注册避坑与48小时兑换指南",
-          "version": "★0",
-          "updated_at": "2026-12-29T10:21:20Z",
-          "summary": "language: HTML",
-          "url": "https://github.com/zhaobenxiang5-coder/muse-ai-invite-guide"
         }
       ]
     },
@@ -562,55 +562,46 @@
       "items": [
         {
           "kind": "repo",
-          "repo": "ModAVD/ModAVD",
-          "title": "开源的 Android 17 模拟器 / Open-source Android 17 emulator",
-          "version": "★186",
-          "updated_at": "2026-12-29T14:50:02Z",
-          "summary": "language: Python",
-          "url": "https://github.com/ModAVD/ModAVD"
+          "repo": "FlyPhantomFly/android-unidbg-mcp",
+          "title": "Standalone MCP server for the unidbg Android emulator: load a .so, set breakpoints, step, trace, patch instructions and call native function…",
+          "version": "★5",
+          "updated_at": "2026-12-29T23:21:44Z",
+          "summary": "language: Java",
+          "url": "https://github.com/FlyPhantomFly/android-unidbg-mcp"
         },
         {
           "kind": "repo",
-          "repo": "limrun-inc/typescript-sdk",
-          "title": "TypeScript SDK and lim CLI for Limrun: cloud iOS simulators, Android emulators, macOS VMs, and remote Xcode and Gradle builds.",
-          "version": "★12",
-          "updated_at": "2026-12-29T14:50:01Z",
-          "summary": "language: TypeScript",
-          "url": "https://github.com/limrun-inc/typescript-sdk"
-        },
-        {
-          "kind": "repo",
-          "repo": "delfrinandopranata/open-simulator",
-          "title": "Free iOS, Android and browser simulators for cloud coding agents",
+          "repo": "loruorg/bareapk",
+          "title": "Run Android apps as normal programs on macOS, Windows and Linux. No emulator, no virtual machine. Pure Rust.",
           "version": "★0",
-          "updated_at": "2026-12-29T14:49:39Z",
-          "summary": "language: JavaScript",
-          "url": "https://github.com/delfrinandopranata/open-simulator"
+          "updated_at": "2026-12-29T23:20:46Z",
+          "summary": "language: Rust",
+          "url": "https://github.com/loruorg/bareapk"
         },
         {
           "kind": "repo",
-          "repo": "LambdaTest/embody",
-          "title": "TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, Android emulators, and re…",
-          "version": "★130",
-          "updated_at": "2026-12-29T14:47:21Z",
+          "repo": "jorotodorovv/agenthaul",
+          "title": "Haul heavy dev work off your laptop",
+          "version": "★1",
+          "updated_at": "2026-12-29T23:19:21Z",
           "summary": "language: TypeScript",
-          "url": "https://github.com/LambdaTest/embody"
+          "url": "https://github.com/jorotodorovv/agenthaul"
         },
         {
           "kind": "repo",
-          "repo": "zhinea/tinydroid",
-          "title": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the bro…",
-          "version": "★1572",
-          "updated_at": "2026-12-29T14:47:08Z",
-          "summary": "language: C",
-          "url": "https://github.com/zhinea/tinydroid"
+          "repo": "ModAVD/ModAVDManager",
+          "title": "ModAVD manager and CLI: create, start and stop instances, fetch components, update the package / ModAVD 的管理器和命令行",
+          "version": "★3",
+          "updated_at": "2026-12-29T23:18:47Z",
+          "summary": "language: Go",
+          "url": "https://github.com/ModAVD/ModAVDManager"
         },
         {
           "kind": "repo",
           "repo": "chingiz/droidcrate",
           "title": "Real Android on Apple Silicon Macs. No VM, no emulator: Android 7.0 and 10 to 16 run as macOS processes. One command runs your APK or tests.",
-          "version": "★4",
-          "updated_at": "2026-12-29T14:45:40Z",
+          "version": "★5",
+          "updated_at": "2026-12-29T23:09:50Z",
           "summary": "language: Shell",
           "url": "https://github.com/chingiz/droidcrate"
         },
@@ -619,36 +610,45 @@
           "repo": "chingiz/droidcrate-engine",
           "title": "Runs Android 7.0 and 10 to 16 on Apple Silicon Macs as ordinary macOS processes: no VM, no emulator, no dependencies. Free for personal use.",
           "version": "★0",
-          "updated_at": "2026-12-29T14:42:05Z",
+          "updated_at": "2026-12-29T23:08:24Z",
           "summary": "language: C++",
           "url": "https://github.com/chingiz/droidcrate-engine"
         },
         {
           "kind": "repo",
-          "repo": "teio980/UmamusumeAss",
-          "title": "赛马娘国际服脚本 / 自动育成与日常助手，支持 Windows 和 macOS | Umamusume: Pretty Derby (Global) auto career & daily bot",
-          "version": "★3",
-          "updated_at": "2026-12-29T14:15:20Z",
+          "repo": "wesmar/wsa-next",
+          "title": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetoot…",
+          "version": "★2697",
+          "updated_at": "2026-12-29T23:03:16Z",
           "summary": "language: C++",
-          "url": "https://github.com/teio980/UmamusumeAss"
+          "url": "https://github.com/wesmar/wsa-next"
         },
         {
           "kind": "repo",
-          "repo": "test-zeus-ai/testzeus-hearth",
-          "title": "Open-source, self-hosted browser and device farm for Kubernetes: one Selenium Grid and Playwright endpoint plus Appium on iOS simulators and…",
-          "version": "★15",
-          "updated_at": "2026-12-29T14:13:38Z",
-          "summary": "language: Rust",
-          "url": "https://github.com/test-zeus-ai/testzeus-hearth"
-        },
-        {
-          "kind": "repo",
-          "repo": "limrun-inc/go-sdk",
-          "title": "Go SDK for Limrun: cloud iOS simulators, Android emulators, macOS VMs, and remote Xcode and Gradle builds.",
+          "repo": "m4xmya/Allulator",
+          "title": "",
           "version": "★0",
-          "updated_at": "2026-12-29T14:04:16Z",
+          "updated_at": "2026-12-29T22:55:39Z",
+          "summary": "language: C++",
+          "url": "https://github.com/m4xmya/Allulator"
+        },
+        {
+          "kind": "repo",
+          "repo": "nassim-arifette/mobile-runner",
+          "title": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+          "version": "★779",
+          "updated_at": "2026-12-29T22:48:20Z",
+          "summary": "language: Rust",
+          "url": "https://github.com/nassim-arifette/mobile-runner"
+        },
+        {
+          "kind": "repo",
+          "repo": "RevylAI/revyl-cli",
+          "title": "Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills",
+          "version": "★528",
+          "updated_at": "2026-12-29T22:38:25Z",
           "summary": "language: Go",
-          "url": "https://github.com/limrun-inc/go-sdk"
+          "url": "https://github.com/RevylAI/revyl-cli"
         }
       ]
     }
